@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T04:31:49Z",
+  "generated_at": "2026-11-28T20:47:37Z",
   "season": 2026,
   "through_week": 11,
   "source_files": [
@@ -52,7 +52,7 @@
     "def_epa": 18,
     "pass_off_epa": 29,
     "pass_def_epa": 23,
-    "rush_off_epa": 7,
+    "rush_off_epa": 6,
     "rush_def_epa": 3
    },
    "primary_qb": "Michael Penix Jr."
@@ -95,9 +95,9 @@
    "rush_def_epa": -0.011,
    "ranks": {
     "off_epa": 7,
-    "def_epa": 7,
+    "def_epa": 8,
     "pass_off_epa": 8,
-    "pass_def_epa": 8,
+    "pass_def_epa": 9,
     "rush_off_epa": 2,
     "rush_def_epa": 18
    },
@@ -122,7 +122,7 @@
     "pass_off_epa": 17,
     "pass_def_epa": 17,
     "rush_off_epa": 15,
-    "rush_def_epa": 20
+    "rush_def_epa": 21
    },
    "primary_qb": "Bryce Young"
   },
@@ -143,9 +143,9 @@
     "off_epa": 9,
     "def_epa": 12,
     "pass_off_epa": 12,
-    "pass_def_epa": 9,
+    "pass_def_epa": 10,
     "rush_off_epa": 14,
-    "rush_def_epa": 27
+    "rush_def_epa": 28
    },
    "primary_qb": "Caleb Williams"
   },
@@ -166,7 +166,7 @@
     "off_epa": 2,
     "def_epa": 16,
     "pass_off_epa": 2,
-    "pass_def_epa": 14,
+    "pass_def_epa": 15,
     "rush_off_epa": 24,
     "rush_def_epa": 32
    },
@@ -187,11 +187,11 @@
    "rush_def_epa": -0.002,
    "ranks": {
     "off_epa": 24,
-    "def_epa": 13,
-    "pass_off_epa": 22,
+    "def_epa": 14,
+    "pass_off_epa": 21,
     "pass_def_epa": 12,
     "rush_off_epa": 28,
-    "rush_def_epa": 22
+    "rush_def_epa": 23
    },
    "primary_qb": "Deshaun Watson"
   },
@@ -225,19 +225,19 @@
    "pf_pg": 21.9,
    "pa_pg": 21.5,
    "last5_margin": 3.0,
-   "off_epa": 0.002,
-   "pass_off_epa": 0.023,
-   "rush_off_epa": -0.027,
-   "def_epa": 0.005,
-   "pass_def_epa": -0.01,
-   "rush_def_epa": 0.028,
+   "off_epa": -0.033,
+   "pass_off_epa": -0.032,
+   "rush_off_epa": -0.034,
+   "def_epa": -0.005,
+   "pass_def_epa": -0.002,
+   "rush_def_epa": -0.009,
    "ranks": {
-    "off_epa": 18,
-    "def_epa": 15,
-    "pass_off_epa": 19,
-    "pass_def_epa": 11,
+    "off_epa": 22,
+    "def_epa": 13,
+    "pass_off_epa": 22,
+    "pass_def_epa": 14,
     "rush_off_epa": 19,
-    "rush_def_epa": 29
+    "rush_def_epa": 19
    },
    "primary_qb": "Bo Nix"
   },
@@ -259,8 +259,8 @@
     "def_epa": 26,
     "pass_off_epa": 4,
     "pass_def_epa": 21,
-    "rush_off_epa": 6,
-    "rush_def_epa": 19
+    "rush_off_epa": 5,
+    "rush_def_epa": 20
    },
    "primary_qb": "Jared Goff"
   },
@@ -279,9 +279,9 @@
    "rush_def_epa": -0.019,
    "ranks": {
     "off_epa": 15,
-    "def_epa": 8,
+    "def_epa": 9,
     "pass_off_epa": 10,
-    "pass_def_epa": 10,
+    "pass_def_epa": 11,
     "rush_off_epa": 32,
     "rush_def_epa": 16
    },
@@ -302,7 +302,7 @@
    "rush_def_epa": -0.04,
    "ranks": {
     "off_epa": 10,
-    "def_epa": 9,
+    "def_epa": 10,
     "pass_off_epa": 7,
     "pass_def_epa": 13,
     "rush_off_epa": 26,
@@ -329,7 +329,7 @@
     "pass_off_epa": 32,
     "pass_def_epa": 18,
     "rush_off_epa": 13,
-    "rush_def_epa": 26
+    "rush_def_epa": 27
    },
    "primary_qb": "Daniel Jones"
   },
@@ -351,7 +351,7 @@
     "def_epa": 1,
     "pass_off_epa": 3,
     "pass_def_epa": 4,
-    "rush_off_epa": 10,
+    "rush_off_epa": 9,
     "rush_def_epa": 1
    },
    "primary_qb": "Trevor Lawrence"
@@ -374,7 +374,7 @@
     "def_epa": 5,
     "pass_off_epa": 6,
     "pass_def_epa": 3,
-    "rush_off_epa": 5,
+    "rush_off_epa": 4,
     "rush_def_epa": 9
    },
    "primary_qb": "Patrick Mahomes"
@@ -397,7 +397,7 @@
     "def_epa": 2,
     "pass_off_epa": 9,
     "pass_def_epa": 2,
-    "rush_off_epa": 8,
+    "rush_off_epa": 7,
     "rush_def_epa": 4
    },
    "primary_qb": "Matthew Stafford"
@@ -467,7 +467,7 @@
     "pass_off_epa": 28,
     "pass_def_epa": 29,
     "rush_off_epa": 18,
-    "rush_def_epa": 5
+    "rush_def_epa": 6
    },
    "primary_qb": "Malik Willis"
   },
@@ -487,7 +487,7 @@
    "ranks": {
     "off_epa": 29,
     "def_epa": 6,
-    "pass_off_epa": 25,
+    "pass_off_epa": 26,
     "pass_def_epa": 6,
     "rush_off_epa": 29,
     "rush_def_epa": 7
@@ -531,12 +531,12 @@
    "pass_def_epa": 0.071,
    "rush_def_epa": -0.006,
    "ranks": {
-    "off_epa": 22,
+    "off_epa": 20,
     "def_epa": 19,
-    "pass_off_epa": 21,
+    "pass_off_epa": 20,
     "pass_def_epa": 20,
     "rush_off_epa": 25,
-    "rush_def_epa": 21
+    "rush_def_epa": 22
    },
    "primary_qb": "Tyler Shough"
   },
@@ -554,12 +554,12 @@
    "pass_def_epa": -0.036,
    "rush_def_epa": 0.003,
    "ranks": {
-    "off_epa": 19,
-    "def_epa": 10,
+    "off_epa": 18,
+    "def_epa": 11,
     "pass_off_epa": 18,
-    "pass_def_epa": 7,
+    "pass_def_epa": 8,
     "rush_off_epa": 22,
-    "rush_def_epa": 24
+    "rush_def_epa": 25
    },
    "primary_qb": "J.J. McCarthy"
   },
@@ -582,7 +582,7 @@
     "pass_off_epa": 14,
     "pass_def_epa": 26,
     "rush_off_epa": 21,
-    "rush_def_epa": 23
+    "rush_def_epa": 24
    },
    "primary_qb": "Geno Smith"
   },
@@ -605,7 +605,7 @@
     "pass_off_epa": 27,
     "pass_def_epa": 22,
     "rush_off_epa": 23,
-    "rush_def_epa": 25
+    "rush_def_epa": 26
    },
    "primary_qb": "Jalen Hurts"
   },
@@ -616,19 +616,19 @@
    "pf_pg": 21.9,
    "pa_pg": 18.7,
    "last5_margin": 5.2,
-   "off_epa": -0.025,
-   "pass_off_epa": -0.071,
-   "rush_off_epa": 0.053,
-   "def_epa": -0.017,
-   "pass_def_epa": 0.009,
-   "rush_def_epa": -0.058,
+   "off_epa": -0.034,
+   "pass_off_epa": -0.061,
+   "rush_off_epa": 0.008,
+   "def_epa": -0.048,
+   "pass_def_epa": -0.04,
+   "rush_def_epa": -0.062,
    "ranks": {
-    "off_epa": 21,
-    "def_epa": 11,
-    "pass_off_epa": 26,
-    "pass_def_epa": 15,
-    "rush_off_epa": 4,
-    "rush_def_epa": 6
+    "off_epa": 23,
+    "def_epa": 7,
+    "pass_off_epa": 25,
+    "pass_def_epa": 7,
+    "rush_off_epa": 10,
+    "rush_def_epa": 5
    },
    "primary_qb": "Aaron Rodgers"
   },
@@ -646,7 +646,7 @@
    "pass_def_epa": -0.096,
    "rush_def_epa": -0.054,
    "ranks": {
-    "off_epa": 20,
+    "off_epa": 19,
     "def_epa": 4,
     "pass_off_epa": 15,
     "pass_def_epa": 5,
@@ -670,7 +670,7 @@
    "rush_def_epa": -0.075,
    "ranks": {
     "off_epa": 1,
-    "def_epa": 14,
+    "def_epa": 15,
     "pass_off_epa": 1,
     "pass_def_epa": 16,
     "rush_off_epa": 1,
@@ -696,7 +696,7 @@
     "def_epa": 3,
     "pass_off_epa": 30,
     "pass_def_epa": 1,
-    "rush_off_epa": 9,
+    "rush_off_epa": 8,
     "rush_def_epa": 13
    },
    "primary_qb": "Baker Mayfield"
@@ -715,7 +715,7 @@
    "pass_def_epa": 0.22,
    "rush_def_epa": -0.012,
    "ranks": {
-    "off_epa": 23,
+    "off_epa": 21,
     "def_epa": 31,
     "pass_off_epa": 24,
     "pass_def_epa": 31,
@@ -740,10 +740,10 @@
    "ranks": {
     "off_epa": 17,
     "def_epa": 23,
-    "pass_off_epa": 20,
+    "pass_off_epa": 19,
     "pass_def_epa": 19,
     "rush_off_epa": 12,
-    "rush_def_epa": 28
+    "rush_def_epa": 29
    },
    "primary_qb": "Jayden Daniels"
   }
@@ -766,8 +766,50 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Billy Bowman Jr.",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "DeMarcco Hellams",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Jahan Dotson",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Matthew Bergeron",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Christian Darrisaw",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Isaiah Rodgers",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jordan Addison",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -787,8 +829,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Jaylinn Hawkins",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Nnamdi Madubuike",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Olaivavega Ioane",
+      "position": "G",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Brevin Jordan",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Danielle Hunter",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Keylan Rutledge",
+      "position": "G",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -808,8 +887,25 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Juwan Johnson",
+      "position": "TE",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Dalton Risner",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Jalen Davis",
+      "position": "CB",
+      "status": "Doubtful"
+     }
+    ]
    }
   },
   {
@@ -829,8 +925,40 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Shelby Harris",
+      "position": "DT",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Charvarius Ward",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jalen Travis",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Jerry Tillery",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Seth McGowan",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Will Mallory",
+      "position": "TE",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -850,8 +978,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Bradley Pinion",
+      "position": "P",
+      "status": "Out"
+     },
+     {
+      "name": "Jared Wayne",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Julius Brents",
+      "position": "CB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -871,8 +1021,40 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Cordale Flott",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Terrell Burgess",
+      "position": "S",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "BJ Green II",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Parker Washington",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Patrick Mekari",
+      "position": "G",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -892,8 +1074,55 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "A.J. Brown",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Carlton Davis III",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Drake Maye",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Daiyan Henley",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Akheem Mesidor",
+      "position": "DE",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Brenen Thompson",
+      "position": "WR",
+      "status": "Doubtful"
+     }
+    ]
    }
   },
   {
@@ -913,8 +1142,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Abraham Lucas",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Jarran Reed",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Quenton Nelson",
+      "position": "G",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Brock Purdy",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Jordan Watkins",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -934,8 +1190,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Amik Robertson",
+      "position": "CB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Carson Beck",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Jon Gaines II",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Zachary Carter",
+      "position": "DT",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -955,8 +1233,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Adam Butler",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Jackson Powers-Johnson",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Tim Keenan III",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Tonka Hemingway",
+      "position": "DT",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Derek Barnett",
+      "position": "DE",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
