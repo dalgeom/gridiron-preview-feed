@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-27T21:50:19Z",
+  "generated_at": "2026-11-28T04:31:49Z",
   "season": 2026,
   "through_week": 11,
   "source_files": [
@@ -219,12 +219,12 @@
    "primary_qb": "Dak Prescott"
   },
   "DEN": {
-   "elo": 1653.7,
-   "games": 10,
-   "record": "8-2",
-   "pf_pg": 23.6,
-   "pa_pg": 21.0,
-   "last5_margin": 8.0,
+   "elo": 1614.3,
+   "games": 11,
+   "record": "8-3",
+   "pf_pg": 21.9,
+   "pa_pg": 21.5,
+   "last5_margin": 3.0,
    "off_epa": 0.002,
    "pass_off_epa": 0.023,
    "rush_off_epa": -0.027,
@@ -610,12 +610,12 @@
    "primary_qb": "Jalen Hurts"
   },
   "PIT": {
-   "elo": 1530.9,
-   "games": 10,
-   "record": "6-4",
-   "pf_pg": 21.4,
-   "pa_pg": 20.1,
-   "last5_margin": 2.2,
+   "elo": 1570.3,
+   "games": 11,
+   "record": "7-4",
+   "pf_pg": 21.9,
+   "pa_pg": 18.7,
+   "last5_margin": 5.2,
    "off_epa": -0.025,
    "pass_off_epa": -0.071,
    "rush_off_epa": 0.053,
@@ -749,59 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_12_DEN_PIT",
-   "game_type": "REG",
-   "week": 12,
-   "gameday": "2026-11-27",
-   "gametime": "15:00",
-   "away": "DEN",
-   "home": "PIT",
-   "location": "Home",
-   "away_rest": 5,
-   "home_rest": 5,
-   "away_qb_name": "Bo Nix",
-   "home_qb_name": "Mason Rudolph",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Caleb Lohner",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Sai'vion Jones",
-      "position": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Taylor Rapp",
-      "position": "S",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Alex Highsmith",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Ben Skowronek",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Gennings Dunker",
-      "position": "G",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_12_ATL_MIN",
    "game_type": "REG",
@@ -940,7 +887,7 @@
    "away_rest": 14,
    "home_rest": 7,
    "away_qb_name": "Drake Maye",
-   "home_qb_name": "Justin Herbert",
+   "home_qb_name": "DJ Uiagalelei",
    "roof": "dome",
    "temp": null,
    "wind": null,
@@ -961,7 +908,7 @@
    "away_rest": 14,
    "home_rest": 7,
    "away_qb_name": "Sam Darnold",
-   "home_qb_name": "Brock Purdy",
+   "home_qb_name": "Mac Jones",
    "roof": "outdoors",
    "temp": null,
    "wind": null,
