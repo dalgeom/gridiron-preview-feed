@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T03:29:30Z",
+  "generated_at": "2026-11-29T21:11:06Z",
   "season": 2026,
   "through_week": 11,
   "source_files": [
@@ -35,12 +35,12 @@
    "primary_qb": "Jacoby Brissett"
   },
   "ATL": {
-   "elo": 1422.3,
-   "games": 10,
-   "record": "3-7",
-   "pf_pg": 20.1,
-   "pa_pg": 25.8,
-   "last5_margin": -10.8,
+   "elo": 1411.5,
+   "games": 11,
+   "record": "3-8",
+   "pf_pg": 19.5,
+   "pa_pg": 26.0,
+   "last5_margin": -12.0,
    "off_epa": -0.066,
    "pass_off_epa": -0.15,
    "rush_off_epa": 0.031,
@@ -472,12 +472,12 @@
    "primary_qb": "Malik Willis"
   },
   "MIN": {
-   "elo": 1593.9,
-   "games": 10,
-   "record": "7-3",
-   "pf_pg": 18.6,
-   "pa_pg": 16.1,
-   "last5_margin": -4.0,
+   "elo": 1604.7,
+   "games": 11,
+   "record": "8-3",
+   "pf_pg": 19.5,
+   "pa_pg": 15.9,
+   "last5_margin": -2.4,
    "off_epa": -0.082,
    "pass_off_epa": -0.07,
    "rush_off_epa": -0.097,
@@ -750,69 +750,6 @@
  },
  "upcoming": [
   {
-   "game_id": "2026_12_ATL_MIN",
-   "game_type": "REG",
-   "week": 12,
-   "gameday": "2026-11-29",
-   "gametime": "13:00",
-   "away": "ATL",
-   "home": "MIN",
-   "location": "Home",
-   "away_rest": 14,
-   "home_rest": 7,
-   "away_qb_name": "Michael Penix Jr.",
-   "home_qb_name": "Kirk Cousins",
-   "roof": "dome",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Billy Bowman Jr.",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "DeMarcco Hellams",
-      "position": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Jahan Dotson",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Matthew Bergeron",
-      "position": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Zachariah Branch",
-      "position": "WR",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Christian Darrisaw",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Isaiah Rodgers",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jordan Addison",
-      "position": "WR",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
    "game_id": "2026_12_BAL_HOU",
    "game_type": "REG",
    "week": 12,
@@ -927,6 +864,11 @@
    "injuries": {
     "away": [
      {
+      "name": "Elijah Campbell",
+      "position": "S",
+      "status": "Out"
+     },
+     {
       "name": "Shelby Harris",
       "position": "DT",
       "status": "Out"
@@ -979,6 +921,11 @@
    "wind": null,
    "injuries": {
     "away": [
+     {
+      "name": "David Onyemata",
+      "position": "DT",
+      "status": "Out"
+     },
      {
       "name": "Omar Cooper Jr.",
       "position": "WR",
@@ -1281,8 +1228,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Bobby Okereke",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Patrick Jones II",
+      "position": "LB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Antoine Winfield Jr.",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Benjamin Morrison",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Josh Hayes",
+      "position": "CB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
