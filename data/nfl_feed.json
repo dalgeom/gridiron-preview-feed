@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T17:59:58Z",
+  "generated_at": "2026-12-03T15:41:08Z",
   "season": 2026,
   "through_week": 12,
   "source_files": [
@@ -766,8 +766,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Jalen Royals",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Jaylon Moore",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Omarr Norman-Lott",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Trey Smith",
+      "position": "G",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Coleman Shelton",
+      "position": "C",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
