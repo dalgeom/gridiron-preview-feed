@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T04:03:54Z",
+  "generated_at": "2026-12-05T21:10:56Z",
   "season": 2026,
   "through_week": 12,
   "source_files": [
@@ -766,8 +766,25 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Joe Burrow",
+      "position": "QB",
+      "status": "Questionable"
+     }
+    ],
+    "home": [
+     {
+      "name": "Derek Barnett",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Malachi Corley",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -787,8 +804,40 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Ennis Rakestraw Jr.",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Malcolm Rodriguez",
+      "position": "LB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Billy Bowman Jr.",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jahan Dotson",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Divine Deablo",
+      "position": "LB",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Michael Penix Jr.",
+      "position": "QB",
+      "status": "Questionable"
+     }
+    ]
    }
   },
   {
@@ -809,7 +858,13 @@
    "wind": null,
    "injuries": {
     "away": [],
-    "home": []
+    "home": [
+     {
+      "name": "Tyler Shough",
+      "position": "QB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -829,8 +884,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Brenton Strange",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Jarrian Jones",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Parker Washington",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Walker Little",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Wyatt Milum",
+      "position": "G",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Colston Loveland",
+      "position": "TE",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -844,14 +936,56 @@
    "location": "Home",
    "away_rest": 7,
    "home_rest": 6,
-   "away_qb_name": "DJ Uiagalelei",
+   "away_qb_name": "Justin Herbert",
    "home_qb_name": "Baker Mayfield",
    "roof": "outdoors",
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Brenen Thompson",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Daiyan Henley",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Derius Davis",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Logan Taylor",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "status": "Questionable"
+     }
+    ],
+    "home": [
+     {
+      "name": "Antoine Winfield Jr.",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Josh Hayes",
+      "position": "CB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -871,8 +1005,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Mac Jones",
+      "position": "QB",
+      "status": "Questionable"
+     }
+    ],
+    "home": [
+     {
+      "name": "Cam Skattebo",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Tavierre Thomas",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "status": "Doubtful"
+     }
+    ]
    }
   },
   {
@@ -892,8 +1053,50 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Ale Kaho",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Amik Robertson",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Antonio Williams",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Luke McCaffrey",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Chandler Zavala",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Dan Moore Jr.",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Jackson Slater",
+      "position": "G",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -913,8 +1116,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Austin Jackson",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Bradley Pinion",
+      "position": "P",
+      "status": "Out"
+     },
+     {
+      "name": "Jared Wayne",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Caleb Lohner",
+      "position": "TE",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -934,8 +1159,50 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Jonathan Jones",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Marcus Epps",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "status": "Doubtful"
+     }
+    ],
+    "home": [
+     {
+      "name": "Bam Knight",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Carson Beck",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Cody Simon",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Jeremiyah Love",
+      "position": "RB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -956,7 +1223,23 @@
    "wind": null,
    "injuries": {
     "away": [],
-    "home": []
+    "home": [
+     {
+      "name": "Carlton Davis III",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Christian Barmore",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Drake Maye",
+      "position": "QB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -977,7 +1260,18 @@
    "wind": null,
    "injuries": {
     "away": [],
-    "home": []
+    "home": [
+     {
+      "name": "Blake Cashman",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Isaiah Rodgers",
+      "position": "CB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -997,8 +1291,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Danielle Hunter",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Jacob Hummel",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Jake Hansen",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Brandin Echols",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jack Sawyer",
+      "position": "LB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -1243,7 +1574,7 @@
    "location": "Home",
    "away_rest": 7,
    "home_rest": 14,
-   "away_qb_name": "DJ Uiagalelei",
+   "away_qb_name": "Justin Herbert",
    "home_qb_name": "Fernando Mendoza",
    "roof": "dome",
    "temp": null,
