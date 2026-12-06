@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T03:41:14Z",
+  "generated_at": "2026-12-06T21:07:40Z",
   "season": 2026,
   "through_week": 12,
   "source_files": [
@@ -403,12 +403,12 @@
    "primary_qb": "Matthew Stafford"
   },
   "LAC": {
-   "elo": 1355.1,
-   "games": 11,
-   "record": "1-10",
-   "pf_pg": 16.2,
-   "pa_pg": 27.4,
-   "last5_margin": -12.4,
+   "elo": 1342.3,
+   "games": 12,
+   "record": "1-11",
+   "pf_pg": 15.8,
+   "pa_pg": 26.8,
+   "last5_margin": -11.0,
    "off_epa": -0.137,
    "pass_off_epa": -0.178,
    "rush_off_epa": -0.092,
@@ -679,12 +679,12 @@
    "primary_qb": "Brock Purdy"
   },
   "TB": {
-   "elo": 1445.6,
-   "games": 11,
-   "record": "3-8",
-   "pf_pg": 22.1,
-   "pa_pg": 22.5,
-   "last5_margin": 3.0,
+   "elo": 1458.5,
+   "games": 12,
+   "record": "4-8",
+   "pf_pg": 21.9,
+   "pa_pg": 21.6,
+   "last5_margin": -1.4,
    "off_epa": -0.056,
    "pass_off_epa": -0.152,
    "rush_off_epa": 0.044,
@@ -702,12 +702,12 @@
    "primary_qb": "Baker Mayfield"
   },
   "TEN": {
-   "elo": 1285.0,
-   "games": 11,
-   "record": "1-10",
-   "pf_pg": 19.7,
-   "pa_pg": 29.7,
-   "last5_margin": -13.0,
+   "elo": 1316.5,
+   "games": 12,
+   "record": "2-10",
+   "pf_pg": 20.3,
+   "pa_pg": 28.9,
+   "last5_margin": -11.0,
    "off_epa": -0.031,
    "pass_off_epa": -0.06,
    "rush_off_epa": 0.011,
@@ -725,12 +725,12 @@
    "primary_qb": "Cam Ward"
   },
   "WAS": {
-   "elo": 1484.6,
-   "games": 11,
-   "record": "5-5-1",
-   "pf_pg": 22.3,
-   "pa_pg": 23.6,
-   "last5_margin": 5.0,
+   "elo": 1453.1,
+   "games": 12,
+   "record": "5-6-1",
+   "pf_pg": 22.1,
+   "pa_pg": 23.9,
+   "last5_margin": 0.2,
    "off_epa": -0.001,
    "pass_off_epa": 0.0,
    "rush_off_epa": -0.002,
@@ -767,6 +767,11 @@
    "wind": null,
    "injuries": {
     "away": [
+     {
+      "name": "Demetrius Knight Jr.",
+      "position": "LB",
+      "status": "Out"
+     },
      {
       "name": "Joe Burrow",
       "position": "QB",
@@ -808,6 +813,11 @@
      {
       "name": "Ennis Rakestraw Jr.",
       "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Isiah Pacheco",
+      "position": "RB",
       "status": "Out"
      },
      {
@@ -926,69 +936,6 @@
    }
   },
   {
-   "game_id": "2026_13_LAC_TB",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "LAC",
-   "home": "TB",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 6,
-   "away_qb_name": "Justin Herbert",
-   "home_qb_name": "Baker Mayfield",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Brenen Thompson",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Daiyan Henley",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Derius Davis",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Kimani Vidal",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Logan Taylor",
-      "position": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Justin Herbert",
-      "position": "QB",
-      "status": "Questionable"
-     }
-    ],
-    "home": [
-     {
-      "name": "Antoine Winfield Jr.",
-      "position": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Josh Hayes",
-      "position": "CB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
    "game_id": "2026_13_SF_NYG",
    "game_type": "REG",
    "week": 13,
@@ -1032,69 +979,6 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "status": "Doubtful"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_WAS_TEN",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "WAS",
-   "home": "TEN",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": "Jayden Daniels",
-   "home_qb_name": "Cam Ward",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Ale Kaho",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Amik Robertson",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Antonio Williams",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Luke McCaffrey",
-      "position": "WR",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Chandler Zavala",
-      "position": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Chimere Dike",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Dan Moore Jr.",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Jackson Slater",
-      "position": "G",
-      "status": "Out"
      }
     ]
    }
@@ -1349,8 +1233,55 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Jake Ferguson",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Jonathan Mingo",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "KaVontae Turpin",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "LT Overton",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "TJ Bass",
+      "position": "G",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Abraham Lucas",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Anthony Bradford",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Jadarian Price",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Jarran Reed",
+      "position": "DT",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
