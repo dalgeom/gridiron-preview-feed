@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T21:07:40Z",
+  "generated_at": "2026-12-07T03:59:47Z",
   "season": 2026,
   "through_week": 12,
   "source_files": [
@@ -12,48 +12,48 @@
  },
  "teams": {
   "ARI": {
-   "elo": 1344.9,
-   "games": 12,
-   "record": "3-9",
-   "pf_pg": 17.3,
-   "pa_pg": 29.2,
-   "last5_margin": -15.2,
-   "off_epa": -0.064,
-   "pass_off_epa": -0.079,
-   "rush_off_epa": -0.039,
-   "def_epa": 0.092,
-   "pass_def_epa": 0.218,
-   "rush_def_epa": -0.037,
+   "elo": 1352.6,
+   "games": 13,
+   "record": "4-9",
+   "pf_pg": 19.0,
+   "pa_pg": 29.8,
+   "last5_margin": -15.6,
+   "off_epa": -0.055,
+   "pass_off_epa": -0.073,
+   "rush_off_epa": -0.028,
+   "def_epa": 0.09,
+   "pass_def_epa": 0.198,
+   "rush_def_epa": -0.021,
    "ranks": {
-    "off_epa": 26,
+    "off_epa": 27,
     "def_epa": 29,
     "pass_off_epa": 26,
-    "pass_def_epa": 32,
-    "rush_off_epa": 20,
-    "rush_def_epa": 9
+    "pass_def_epa": 31,
+    "rush_off_epa": 18,
+    "rush_def_epa": 16
    },
    "primary_qb": "Jacoby Brissett"
   },
   "ATL": {
-   "elo": 1411.5,
-   "games": 11,
-   "record": "3-8",
-   "pf_pg": 19.5,
-   "pa_pg": 26.0,
-   "last5_margin": -12.0,
-   "off_epa": -0.065,
-   "pass_off_epa": -0.163,
-   "rush_off_epa": 0.04,
-   "def_epa": 0.033,
-   "pass_def_epa": 0.098,
-   "rush_def_epa": -0.057,
+   "elo": 1399.6,
+   "games": 12,
+   "record": "3-9",
+   "pf_pg": 18.9,
+   "pa_pg": 25.5,
+   "last5_margin": -15.4,
+   "off_epa": -0.081,
+   "pass_off_epa": -0.17,
+   "rush_off_epa": 0.02,
+   "def_epa": 0.026,
+   "pass_def_epa": 0.105,
+   "rush_def_epa": -0.078,
    "ranks": {
-    "off_epa": 27,
-    "def_epa": 20,
-    "pass_off_epa": 30,
-    "pass_def_epa": 23,
-    "rush_off_epa": 5,
-    "rush_def_epa": 7
+    "off_epa": 29,
+    "def_epa": 17,
+    "pass_off_epa": 31,
+    "pass_def_epa": 25,
+    "rush_off_epa": 9,
+    "rush_def_epa": 2
    },
    "primary_qb": "Michael Penix Jr."
   },
@@ -71,127 +71,127 @@
    "pass_def_epa": 0.108,
    "rush_def_epa": -0.028,
    "ranks": {
-    "off_epa": 13,
-    "def_epa": 24,
+    "off_epa": 14,
+    "def_epa": 25,
     "pass_off_epa": 16,
     "pass_def_epa": 26,
-    "rush_off_epa": 17,
-    "rush_def_epa": 13
+    "rush_off_epa": 16,
+    "rush_def_epa": 15
    },
    "primary_qb": "Lamar Jackson"
   },
   "BUF": {
-   "elo": 1713.0,
-   "games": 11,
-   "record": "10-1",
-   "pf_pg": 29.6,
-   "pa_pg": 19.8,
-   "last5_margin": 16.4,
-   "off_epa": 0.108,
-   "pass_off_epa": 0.118,
-   "rush_off_epa": 0.097,
-   "def_epa": -0.024,
-   "pass_def_epa": -0.032,
-   "rush_def_epa": -0.011,
+   "elo": 1698.1,
+   "games": 12,
+   "record": "10-2",
+   "pf_pg": 29.2,
+   "pa_pg": 20.3,
+   "last5_margin": 10.8,
+   "off_epa": 0.105,
+   "pass_off_epa": 0.115,
+   "rush_off_epa": 0.094,
+   "def_epa": -0.02,
+   "pass_def_epa": -0.025,
+   "rush_def_epa": -0.01,
    "ranks": {
-    "off_epa": 7,
-    "def_epa": 8,
-    "pass_off_epa": 8,
-    "pass_def_epa": 8,
+    "off_epa": 5,
+    "def_epa": 11,
+    "pass_off_epa": 9,
+    "pass_def_epa": 10,
     "rush_off_epa": 1,
-    "rush_def_epa": 17
+    "rush_def_epa": 20
    },
    "primary_qb": "Josh Allen"
   },
   "CAR": {
-   "elo": 1493.3,
-   "games": 11,
-   "record": "6-5",
-   "pf_pg": 26.5,
-   "pa_pg": 26.3,
-   "last5_margin": 2.0,
+   "elo": 1479.2,
+   "games": 12,
+   "record": "6-6",
+   "pf_pg": 25.8,
+   "pa_pg": 26.6,
+   "last5_margin": 1.0,
    "off_epa": 0.044,
-   "pass_off_epa": 0.06,
-   "rush_off_epa": 0.019,
-   "def_epa": 0.03,
-   "pass_def_epa": 0.037,
-   "rush_def_epa": 0.021,
+   "pass_off_epa": 0.057,
+   "rush_off_epa": 0.024,
+   "def_epa": 0.044,
+   "pass_def_epa": 0.058,
+   "rush_def_epa": 0.024,
    "ranks": {
     "off_epa": 9,
-    "def_epa": 18,
+    "def_epa": 24,
     "pass_off_epa": 15,
     "pass_def_epa": 17,
-    "rush_off_epa": 10,
-    "rush_def_epa": 30
+    "rush_off_epa": 8,
+    "rush_def_epa": 31
    },
    "primary_qb": "Bryce Young"
   },
   "CHI": {
-   "elo": 1655.9,
-   "games": 11,
-   "record": "9-2",
-   "pf_pg": 27.4,
-   "pa_pg": 21.1,
-   "last5_margin": 7.6,
-   "off_epa": 0.042,
-   "pass_off_epa": 0.088,
-   "rush_off_epa": -0.01,
-   "def_epa": -0.012,
-   "pass_def_epa": -0.028,
-   "rush_def_epa": 0.013,
+   "elo": 1678.6,
+   "games": 12,
+   "record": "10-2",
+   "pf_pg": 27.3,
+   "pa_pg": 20.1,
+   "last5_margin": 10.0,
+   "off_epa": 0.038,
+   "pass_off_epa": 0.091,
+   "rush_off_epa": -0.022,
+   "def_epa": -0.035,
+   "pass_def_epa": -0.07,
+   "rush_def_epa": 0.021,
    "ranks": {
     "off_epa": 11,
-    "def_epa": 12,
-    "pass_off_epa": 13,
-    "pass_def_epa": 10,
-    "rush_off_epa": 16,
-    "rush_def_epa": 26
+    "def_epa": 8,
+    "pass_off_epa": 11,
+    "pass_def_epa": 7,
+    "rush_off_epa": 17,
+    "rush_def_epa": 29
    },
    "primary_qb": "Caleb Williams"
   },
   "CIN": {
-   "elo": 1606.1,
-   "games": 11,
-   "record": "8-3",
-   "pf_pg": 28.8,
-   "pa_pg": 20.4,
-   "last5_margin": 10.4,
-   "off_epa": 0.128,
-   "pass_off_epa": 0.244,
-   "rush_off_epa": -0.069,
-   "def_epa": 0.006,
-   "pass_def_epa": -0.007,
-   "rush_def_epa": 0.025,
+   "elo": 1565.5,
+   "games": 12,
+   "record": "8-4",
+   "pf_pg": 27.2,
+   "pa_pg": 20.9,
+   "last5_margin": 5.6,
+   "off_epa": 0.101,
+   "pass_off_epa": 0.203,
+   "rush_off_epa": -0.082,
+   "def_epa": 0.011,
+   "pass_def_epa": 0.005,
+   "rush_def_epa": 0.021,
    "ranks": {
-    "off_epa": 3,
+    "off_epa": 6,
     "def_epa": 16,
     "pass_off_epa": 2,
-    "pass_def_epa": 12,
-    "rush_off_epa": 23,
-    "rush_def_epa": 31
+    "pass_def_epa": 14,
+    "rush_off_epa": 25,
+    "rush_def_epa": 30
    },
    "primary_qb": "Joe Burrow"
   },
   "CLE": {
-   "elo": 1439.8,
-   "games": 11,
-   "record": "6-5",
-   "pf_pg": 18.3,
-   "pa_pg": 21.5,
-   "last5_margin": -3.8,
-   "off_epa": -0.035,
-   "pass_off_epa": 0.005,
-   "rush_off_epa": -0.095,
-   "def_epa": -0.01,
-   "pass_def_epa": -0.0,
-   "rush_def_epa": -0.022,
+   "elo": 1480.3,
+   "games": 12,
+   "record": "7-5",
+   "pf_pg": 19.0,
+   "pa_pg": 20.5,
+   "last5_margin": -1.0,
+   "off_epa": -0.027,
+   "pass_off_epa": 0.016,
+   "rush_off_epa": -0.087,
+   "def_epa": -0.024,
+   "pass_def_epa": -0.015,
+   "rush_def_epa": -0.035,
    "ranks": {
-    "off_epa": 24,
-    "def_epa": 13,
+    "off_epa": 22,
+    "def_epa": 9,
     "pass_off_epa": 19,
-    "pass_def_epa": 14,
-    "rush_off_epa": 29,
-    "rush_def_epa": 15
+    "pass_def_epa": 11,
+    "rush_off_epa": 28,
+    "rush_def_epa": 8
    },
    "primary_qb": "Deshaun Watson"
   },
@@ -210,80 +210,80 @@
    "rush_def_epa": 0.037,
    "ranks": {
     "off_epa": 2,
-    "def_epa": 31,
-    "pass_off_epa": 5,
-    "pass_def_epa": 30,
+    "def_epa": 32,
+    "pass_off_epa": 4,
+    "pass_def_epa": 29,
     "rush_off_epa": 3,
     "rush_def_epa": 32
    },
    "primary_qb": "Dak Prescott"
   },
   "DEN": {
-   "elo": 1614.3,
-   "games": 11,
-   "record": "8-3",
-   "pf_pg": 21.9,
-   "pa_pg": 21.5,
-   "last5_margin": 3.0,
-   "off_epa": -0.033,
-   "pass_off_epa": -0.032,
-   "rush_off_epa": -0.034,
-   "def_epa": -0.005,
-   "pass_def_epa": -0.002,
-   "rush_def_epa": -0.009,
+   "elo": 1621.8,
+   "games": 12,
+   "record": "9-3",
+   "pf_pg": 23.5,
+   "pa_pg": 20.6,
+   "last5_margin": 6.4,
+   "off_epa": -0.008,
+   "pass_off_epa": 0.01,
+   "rush_off_epa": -0.031,
+   "def_epa": -0.012,
+   "pass_def_epa": -0.011,
+   "rush_def_epa": -0.014,
    "ranks": {
-    "off_epa": 21,
-    "def_epa": 15,
-    "pass_off_epa": 22,
-    "pass_def_epa": 13,
+    "off_epa": 19,
+    "def_epa": 13,
+    "pass_off_epa": 20,
+    "pass_def_epa": 12,
     "rush_off_epa": 19,
     "rush_def_epa": 19
    },
    "primary_qb": "Bo Nix"
   },
   "DET": {
-   "elo": 1616.0,
-   "games": 11,
-   "record": "8-3",
-   "pf_pg": 29.4,
-   "pa_pg": 23.5,
-   "last5_margin": 9.0,
-   "off_epa": 0.126,
+   "elo": 1627.9,
+   "games": 12,
+   "record": "9-3",
+   "pf_pg": 28.6,
+   "pa_pg": 22.6,
+   "last5_margin": 9.8,
+   "off_epa": 0.112,
    "pass_off_epa": 0.198,
-   "rush_off_epa": 0.038,
-   "def_epa": 0.06,
-   "pass_def_epa": 0.099,
-   "rush_def_epa": -0.009,
+   "rush_off_epa": 0.009,
+   "def_epa": 0.035,
+   "pass_def_epa": 0.072,
+   "rush_def_epa": -0.03,
    "ranks": {
-    "off_epa": 4,
-    "def_epa": 28,
-    "pass_off_epa": 4,
-    "pass_def_epa": 24,
-    "rush_off_epa": 6,
-    "rush_def_epa": 20
+    "off_epa": 3,
+    "def_epa": 19,
+    "pass_off_epa": 3,
+    "pass_def_epa": 20,
+    "rush_off_epa": 11,
+    "rush_def_epa": 13
    },
    "primary_qb": "Jared Goff"
   },
   "GB": {
-   "elo": 1529.3,
-   "games": 11,
-   "record": "6-5",
-   "pf_pg": 21.7,
-   "pa_pg": 22.5,
-   "last5_margin": -2.0,
-   "off_epa": 0.014,
-   "pass_off_epa": 0.109,
+   "elo": 1548.1,
+   "games": 12,
+   "record": "7-5",
+   "pf_pg": 22.7,
+   "pa_pg": 22.2,
+   "last5_margin": 1.2,
+   "off_epa": 0.019,
+   "pass_off_epa": 0.12,
    "rush_off_epa": -0.159,
-   "def_epa": -0.022,
-   "pass_def_epa": -0.024,
-   "rush_def_epa": -0.019,
+   "def_epa": -0.024,
+   "pass_def_epa": -0.026,
+   "rush_def_epa": -0.021,
    "ranks": {
-    "off_epa": 14,
-    "def_epa": 9,
-    "pass_off_epa": 9,
-    "pass_def_epa": 11,
+    "off_epa": 13,
+    "def_epa": 10,
+    "pass_off_epa": 7,
+    "pass_def_epa": 9,
     "rush_off_epa": 32,
-    "rush_def_epa": 16
+    "rush_def_epa": 17
    },
    "primary_qb": "Jordan Love"
   },
@@ -302,11 +302,11 @@
    "rush_def_epa": -0.035,
    "ranks": {
     "off_epa": 12,
-    "def_epa": 11,
-    "pass_off_epa": 7,
-    "pass_def_epa": 15,
-    "rush_off_epa": 25,
-    "rush_def_epa": 11
+    "def_epa": 12,
+    "pass_off_epa": 8,
+    "pass_def_epa": 13,
+    "rush_off_epa": 26,
+    "rush_def_epa": 9
    },
    "primary_qb": "C.J. Stroud"
   },
@@ -334,24 +334,24 @@
    "primary_qb": "Daniel Jones"
   },
   "JAX": {
-   "elo": 1632.8,
-   "games": 11,
-   "record": "8-3",
-   "pf_pg": 29.5,
-   "pa_pg": 17.0,
-   "last5_margin": 17.4,
-   "off_epa": 0.124,
-   "pass_off_epa": 0.206,
-   "rush_off_epa": 0.029,
-   "def_epa": -0.091,
-   "pass_def_epa": -0.096,
-   "rush_def_epa": -0.083,
+   "elo": 1610.0,
+   "games": 12,
+   "record": "8-4",
+   "pf_pg": 27.8,
+   "pa_pg": 17.8,
+   "last5_margin": 6.8,
+   "off_epa": 0.091,
+   "pass_off_epa": 0.139,
+   "rush_off_epa": 0.034,
+   "def_epa": -0.084,
+   "pass_def_epa": -0.078,
+   "rush_def_epa": -0.092,
    "ranks": {
-    "off_epa": 5,
+    "off_epa": 7,
     "def_epa": 1,
-    "pass_off_epa": 3,
-    "pass_def_epa": 3,
-    "rush_off_epa": 7,
+    "pass_off_epa": 6,
+    "pass_def_epa": 5,
+    "rush_off_epa": 4,
     "rush_def_epa": 1
    },
    "primary_qb": "Trevor Lawrence"
@@ -370,12 +370,12 @@
    "pass_def_epa": -0.111,
    "rush_def_epa": -0.034,
    "ranks": {
-    "off_epa": 6,
+    "off_epa": 4,
     "def_epa": 2,
-    "pass_off_epa": 6,
+    "pass_off_epa": 5,
     "pass_def_epa": 1,
-    "rush_off_epa": 8,
-    "rush_def_epa": 12
+    "rush_off_epa": 6,
+    "rush_def_epa": 10
    },
    "primary_qb": "Patrick Mahomes"
   },
@@ -395,9 +395,9 @@
    "ranks": {
     "off_epa": 8,
     "def_epa": 3,
-    "pass_off_epa": 11,
+    "pass_off_epa": 12,
     "pass_def_epa": 6,
-    "rush_off_epa": 9,
+    "rush_off_epa": 7,
     "rush_def_epa": 3
    },
    "primary_qb": "Matthew Stafford"
@@ -409,19 +409,19 @@
    "pf_pg": 15.8,
    "pa_pg": 26.8,
    "last5_margin": -11.0,
-   "off_epa": -0.137,
-   "pass_off_epa": -0.178,
-   "rush_off_epa": -0.092,
-   "def_epa": 0.047,
-   "pass_def_epa": 0.116,
-   "rush_def_epa": -0.026,
+   "off_epa": -0.132,
+   "pass_off_epa": -0.163,
+   "rush_off_epa": -0.097,
+   "def_epa": 0.052,
+   "pass_def_epa": 0.132,
+   "rush_def_epa": -0.031,
    "ranks": {
     "off_epa": 32,
-    "def_epa": 25,
-    "pass_off_epa": 31,
+    "def_epa": 26,
+    "pass_off_epa": 30,
     "pass_def_epa": 27,
-    "rush_off_epa": 28,
-    "rush_def_epa": 14
+    "rush_off_epa": 30,
+    "rush_def_epa": 12
    },
    "primary_qb": "Justin Herbert"
   },
@@ -439,125 +439,125 @@
    "pass_def_epa": 0.161,
    "rush_def_epa": 0.019,
    "ranks": {
-    "off_epa": 16,
+    "off_epa": 17,
     "def_epa": 30,
     "pass_off_epa": 10,
     "pass_def_epa": 28,
     "rush_off_epa": 31,
-    "rush_def_epa": 29
+    "rush_def_epa": 28
    },
    "primary_qb": "Kirk Cousins"
   },
   "MIA": {
-   "elo": 1323.5,
-   "games": 11,
-   "record": "1-10",
-   "pf_pg": 15.4,
-   "pa_pg": 24.8,
-   "last5_margin": -9.0,
-   "off_epa": -0.092,
-   "pass_off_epa": -0.141,
-   "rush_off_epa": -0.032,
-   "def_epa": 0.05,
-   "pass_def_epa": 0.175,
-   "rush_def_epa": -0.077,
+   "elo": 1316.1,
+   "games": 12,
+   "record": "1-11",
+   "pf_pg": 14.9,
+   "pa_pg": 26.2,
+   "last5_margin": -14.2,
+   "off_epa": -0.094,
+   "pass_off_epa": -0.142,
+   "rush_off_epa": -0.035,
+   "def_epa": 0.067,
+   "pass_def_epa": 0.206,
+   "rush_def_epa": -0.069,
    "ranks": {
     "off_epa": 30,
-    "def_epa": 26,
-    "pass_off_epa": 28,
-    "pass_def_epa": 29,
-    "rush_off_epa": 18,
-    "rush_def_epa": 2
+    "def_epa": 28,
+    "pass_off_epa": 29,
+    "pass_def_epa": 32,
+    "rush_off_epa": 20,
+    "rush_def_epa": 4
    },
    "primary_qb": "Malik Willis"
   },
   "MIN": {
-   "elo": 1604.7,
-   "games": 11,
-   "record": "8-3",
-   "pf_pg": 19.5,
-   "pa_pg": 15.9,
-   "last5_margin": -2.4,
-   "off_epa": -0.073,
-   "pass_off_epa": -0.064,
-   "rush_off_epa": -0.085,
-   "def_epa": -0.071,
-   "pass_def_epa": -0.102,
-   "rush_def_epa": -0.036,
+   "elo": 1618.8,
+   "games": 12,
+   "record": "9-3",
+   "pf_pg": 20.3,
+   "pa_pg": 16.0,
+   "last5_margin": 1.0,
+   "off_epa": -0.048,
+   "pass_off_epa": -0.028,
+   "rush_off_epa": -0.072,
+   "def_epa": -0.062,
+   "pass_def_epa": -0.089,
+   "rush_def_epa": -0.029,
    "ranks": {
-    "off_epa": 28,
+    "off_epa": 26,
     "def_epa": 5,
-    "pass_off_epa": 25,
+    "pass_off_epa": 23,
     "pass_def_epa": 2,
-    "rush_off_epa": 26,
-    "rush_def_epa": 10
+    "rush_off_epa": 24,
+    "rush_def_epa": 14
    },
    "primary_qb": "Kyler Murray"
   },
   "NE": {
-   "elo": 1559.1,
-   "games": 11,
-   "record": "6-5",
-   "pf_pg": 23.3,
-   "pa_pg": 22.9,
-   "last5_margin": -3.8,
-   "off_epa": 0.043,
-   "pass_off_epa": 0.089,
+   "elo": 1574.1,
+   "games": 12,
+   "record": "7-5",
+   "pf_pg": 23.5,
+   "pa_pg": 23.0,
+   "last5_margin": -2.2,
+   "off_epa": 0.042,
+   "pass_off_epa": 0.087,
    "rush_off_epa": -0.009,
-   "def_epa": 0.033,
-   "pass_def_epa": 0.089,
-   "rush_def_epa": -0.04,
+   "def_epa": 0.036,
+   "pass_def_epa": 0.088,
+   "rush_def_epa": -0.032,
    "ranks": {
     "off_epa": 10,
-    "def_epa": 21,
-    "pass_off_epa": 12,
-    "pass_def_epa": 22,
+    "def_epa": 20,
+    "pass_off_epa": 13,
+    "pass_def_epa": 23,
     "rush_off_epa": 15,
-    "rush_def_epa": 8
+    "rush_def_epa": 11
    },
    "primary_qb": "Drake Maye"
   },
   "NO": {
-   "elo": 1390.2,
-   "games": 11,
-   "record": "3-8",
-   "pf_pg": 20.4,
-   "pa_pg": 25.1,
-   "last5_margin": -5.2,
-   "off_epa": -0.034,
-   "pass_off_epa": -0.001,
-   "rush_off_epa": -0.09,
-   "def_epa": 0.032,
-   "pass_def_epa": 0.071,
-   "rush_def_epa": -0.01,
+   "elo": 1371.4,
+   "games": 12,
+   "record": "3-9",
+   "pf_pg": 20.3,
+   "pa_pg": 25.8,
+   "last5_margin": -6.6,
+   "off_epa": -0.035,
+   "pass_off_epa": -0.004,
+   "rush_off_epa": -0.083,
+   "def_epa": 0.036,
+   "pass_def_epa": 0.086,
+   "rush_def_epa": -0.02,
    "ranks": {
-    "off_epa": 22,
-    "def_epa": 19,
+    "off_epa": 24,
+    "def_epa": 21,
     "pass_off_epa": 21,
-    "pass_def_epa": 20,
+    "pass_def_epa": 21,
     "rush_off_epa": 27,
     "rush_def_epa": 18
    },
    "primary_qb": "Tyler Shough"
   },
   "NYG": {
-   "elo": 1507.7,
-   "games": 11,
-   "record": "7-3-1",
+   "elo": 1493.2,
+   "games": 12,
+   "record": "7-4-1",
    "pf_pg": 23.6,
-   "pa_pg": 22.2,
-   "last5_margin": 4.0,
-   "off_epa": 0.001,
-   "pass_off_epa": 0.037,
-   "rush_off_epa": -0.046,
-   "def_epa": -0.016,
-   "pass_def_epa": -0.031,
-   "rush_def_epa": 0.003,
+   "pa_pg": 23.1,
+   "last5_margin": 0.8,
+   "off_epa": 0.006,
+   "pass_off_epa": 0.045,
+   "rush_off_epa": -0.044,
+   "def_epa": 0.007,
+   "pass_def_epa": 0.012,
+   "rush_def_epa": 0.001,
    "ranks": {
-    "off_epa": 17,
-    "def_epa": 10,
-    "pass_off_epa": 18,
-    "pass_def_epa": 9,
+    "off_epa": 16,
+    "def_epa": 15,
+    "pass_off_epa": 17,
+    "pass_def_epa": 15,
     "rush_off_epa": 21,
     "rush_def_epa": 23
    },
@@ -580,31 +580,31 @@
     "off_epa": 15,
     "def_epa": 23,
     "pass_off_epa": 14,
-    "pass_def_epa": 21,
-    "rush_off_epa": 22,
+    "pass_def_epa": 22,
+    "rush_off_epa": 23,
     "rush_def_epa": 21
    },
    "primary_qb": "Geno Smith"
   },
   "PHI": {
-   "elo": 1425.7,
-   "games": 11,
-   "record": "4-7",
-   "pf_pg": 18.7,
-   "pa_pg": 25.0,
-   "last5_margin": -7.6,
-   "off_epa": -0.086,
-   "pass_off_epa": -0.097,
-   "rush_off_epa": -0.071,
-   "def_epa": 0.058,
-   "pass_def_epa": 0.101,
-   "rush_def_epa": 0.007,
+   "elo": 1418.0,
+   "games": 12,
+   "record": "4-8",
+   "pf_pg": 20.3,
+   "pa_pg": 26.2,
+   "last5_margin": -4.4,
+   "off_epa": -0.074,
+   "pass_off_epa": -0.094,
+   "rush_off_epa": -0.045,
+   "def_epa": 0.057,
+   "pass_def_epa": 0.097,
+   "rush_def_epa": 0.012,
    "ranks": {
-    "off_epa": 29,
+    "off_epa": 28,
     "def_epa": 27,
     "pass_off_epa": 27,
-    "pass_def_epa": 25,
-    "rush_off_epa": 24,
+    "pass_def_epa": 24,
+    "rush_off_epa": 22,
     "rush_def_epa": 25
    },
    "primary_qb": "Jalen Hurts"
@@ -625,10 +625,10 @@
    "ranks": {
     "off_epa": 23,
     "def_epa": 7,
-    "pass_off_epa": 24,
-    "pass_def_epa": 7,
+    "pass_off_epa": 25,
+    "pass_def_epa": 8,
     "rush_off_epa": 12,
-    "rush_def_epa": 5
+    "rush_def_epa": 6
    },
    "primary_qb": "Aaron Rodgers"
   },
@@ -646,35 +646,35 @@
    "pass_def_epa": -0.085,
    "rush_def_epa": -0.058,
    "ranks": {
-    "off_epa": 19,
+    "off_epa": 21,
     "def_epa": 4,
-    "pass_off_epa": 17,
-    "pass_def_epa": 5,
-    "rush_off_epa": 30,
-    "rush_def_epa": 6
+    "pass_off_epa": 18,
+    "pass_def_epa": 3,
+    "rush_off_epa": 29,
+    "rush_def_epa": 7
    },
    "primary_qb": "Drew Lock"
   },
   "SF": {
-   "elo": 1686.2,
-   "games": 11,
-   "record": "10-1",
-   "pf_pg": 30.5,
-   "pa_pg": 20.3,
-   "last5_margin": 9.2,
-   "off_epa": 0.192,
-   "pass_off_epa": 0.293,
-   "rush_off_epa": 0.082,
-   "def_epa": -0.006,
-   "pass_def_epa": 0.035,
-   "rush_def_epa": -0.073,
+   "elo": 1700.7,
+   "games": 12,
+   "record": "11-1",
+   "pf_pg": 30.8,
+   "pa_pg": 20.5,
+   "last5_margin": 13.0,
+   "off_epa": 0.197,
+   "pass_off_epa": 0.308,
+   "rush_off_epa": 0.074,
+   "def_epa": -0.0,
+   "pass_def_epa": 0.042,
+   "rush_def_epa": -0.069,
    "ranks": {
     "off_epa": 1,
     "def_epa": 14,
     "pass_off_epa": 1,
     "pass_def_epa": 16,
     "rush_off_epa": 2,
-    "rush_def_epa": 4
+    "rush_def_epa": 5
    },
    "primary_qb": "Brock Purdy"
   },
@@ -685,19 +685,19 @@
    "pf_pg": 21.9,
    "pa_pg": 21.6,
    "last5_margin": -1.4,
-   "off_epa": -0.056,
-   "pass_off_epa": -0.152,
-   "rush_off_epa": 0.044,
-   "def_epa": -0.05,
-   "pass_def_epa": -0.088,
-   "rush_def_epa": 0.006,
+   "off_epa": -0.043,
+   "pass_off_epa": -0.117,
+   "rush_off_epa": 0.032,
+   "def_epa": -0.051,
+   "pass_def_epa": -0.08,
+   "rush_def_epa": -0.007,
    "ranks": {
     "off_epa": 25,
     "def_epa": 6,
-    "pass_off_epa": 29,
+    "pass_off_epa": 28,
     "pass_def_epa": 4,
-    "rush_off_epa": 4,
-    "rush_def_epa": 24
+    "rush_off_epa": 5,
+    "rush_def_epa": 22
    },
    "primary_qb": "Baker Mayfield"
   },
@@ -708,19 +708,19 @@
    "pf_pg": 20.3,
    "pa_pg": 28.9,
    "last5_margin": -11.0,
-   "off_epa": -0.031,
-   "pass_off_epa": -0.06,
-   "rush_off_epa": 0.011,
-   "def_epa": 0.118,
-   "pass_def_epa": 0.217,
-   "rush_def_epa": -0.0,
+   "off_epa": -0.017,
+   "pass_off_epa": -0.03,
+   "rush_off_epa": -0.001,
+   "def_epa": 0.112,
+   "pass_def_epa": 0.195,
+   "rush_def_epa": 0.012,
    "ranks": {
     "off_epa": 20,
-    "def_epa": 32,
-    "pass_off_epa": 23,
-    "pass_def_epa": 31,
-    "rush_off_epa": 11,
-    "rush_def_epa": 22
+    "def_epa": 31,
+    "pass_off_epa": 24,
+    "pass_def_epa": 30,
+    "rush_off_epa": 14,
+    "rush_def_epa": 26
    },
    "primary_qb": "Cam Ward"
   },
@@ -731,433 +731,24 @@
    "pf_pg": 22.1,
    "pa_pg": 23.9,
    "last5_margin": 0.2,
-   "off_epa": -0.001,
-   "pass_off_epa": 0.0,
-   "rush_off_epa": -0.002,
-   "def_epa": 0.027,
-   "pass_def_epa": 0.037,
-   "rush_def_epa": 0.013,
+   "off_epa": 0.001,
+   "pass_off_epa": -0.007,
+   "rush_off_epa": 0.011,
+   "def_epa": 0.034,
+   "pass_def_epa": 0.058,
+   "rush_def_epa": 0.002,
    "ranks": {
     "off_epa": 18,
-    "def_epa": 17,
-    "pass_off_epa": 20,
+    "def_epa": 18,
+    "pass_off_epa": 22,
     "pass_def_epa": 18,
-    "rush_off_epa": 14,
-    "rush_def_epa": 28
+    "rush_off_epa": 10,
+    "rush_def_epa": 24
    },
    "primary_qb": "Jayden Daniels"
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_13_CIN_CLE",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "CIN",
-   "home": "CLE",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": "Joe Burrow",
-   "home_qb_name": "Shedeur Sanders",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Demetrius Knight Jr.",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "status": "Questionable"
-     }
-    ],
-    "home": [
-     {
-      "name": "Derek Barnett",
-      "position": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Malachi Corley",
-      "position": "WR",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_DET_ATL",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "DET",
-   "home": "ATL",
-   "location": "Home",
-   "away_rest": 10,
-   "home_rest": 7,
-   "away_qb_name": "Jared Goff",
-   "home_qb_name": "Michael Penix Jr.",
-   "roof": null,
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Ennis Rakestraw Jr.",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Isiah Pacheco",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Malcolm Rodriguez",
-      "position": "LB",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Billy Bowman Jr.",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jahan Dotson",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Divine Deablo",
-      "position": "LB",
-      "status": "Doubtful"
-     },
-     {
-      "name": "Michael Penix Jr.",
-      "position": "QB",
-      "status": "Questionable"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_GB_NO",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "GB",
-   "home": "NO",
-   "location": "Home",
-   "away_rest": 11,
-   "home_rest": 7,
-   "away_qb_name": "Jordan Love",
-   "home_qb_name": "Spencer Rattler",
-   "roof": "dome",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [],
-    "home": [
-     {
-      "name": "Tyler Shough",
-      "position": "QB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_JAX_CHI",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "JAX",
-   "home": "CHI",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 10,
-   "away_qb_name": "Trevor Lawrence",
-   "home_qb_name": "Caleb Williams",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Brenton Strange",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Jarrian Jones",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Parker Washington",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Walker Little",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Wyatt Milum",
-      "position": "G",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Colston Loveland",
-      "position": "TE",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_SF_NYG",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "13:00",
-   "away": "SF",
-   "home": "NYG",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": "Brock Purdy",
-   "home_qb_name": "J.J. McCarthy",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Deebo Samuel Sr.",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Mac Jones",
-      "position": "QB",
-      "status": "Questionable"
-     }
-    ],
-    "home": [
-     {
-      "name": "Cam Skattebo",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Tavierre Thomas",
-      "position": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "status": "Doubtful"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_MIA_DEN",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "16:05",
-   "away": "MIA",
-   "home": "DEN",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 9,
-   "away_qb_name": "Kyle McCord",
-   "home_qb_name": "Bo Nix",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Austin Jackson",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Bradley Pinion",
-      "position": "P",
-      "status": "Out"
-     },
-     {
-      "name": "Jared Wayne",
-      "position": "WR",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Caleb Lohner",
-      "position": "TE",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_PHI_ARI",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "16:05",
-   "away": "PHI",
-   "home": "ARI",
-   "location": "Home",
-   "away_rest": 10,
-   "home_rest": 7,
-   "away_qb_name": "Joe Milton III",
-   "home_qb_name": "Kedon Slovis",
-   "roof": null,
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Dallas Goedert",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Jonathan Jones",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Marcus Epps",
-      "position": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Tank Bigsby",
-      "position": "RB",
-      "status": "Doubtful"
-     }
-    ],
-    "home": [
-     {
-      "name": "Bam Knight",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Carson Beck",
-      "position": "QB",
-      "status": "Out"
-     },
-     {
-      "name": "Cody Simon",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Jeremiyah Love",
-      "position": "RB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_BUF_NE",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "16:25",
-   "away": "BUF",
-   "home": "NE",
-   "location": "Home",
-   "away_rest": 10,
-   "home_rest": 7,
-   "away_qb_name": "Josh Allen",
-   "home_qb_name": "Tommy DeVito",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [],
-    "home": [
-     {
-      "name": "Carlton Davis III",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Christian Barmore",
-      "position": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Drake Maye",
-      "position": "QB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_13_CAR_MIN",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "16:25",
-   "away": "CAR",
-   "home": "MIN",
-   "location": "Home",
-   "away_rest": 6,
-   "home_rest": 7,
-   "away_qb_name": "Bryce Young",
-   "home_qb_name": "Kirk Cousins",
-   "roof": "dome",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [],
-    "home": [
-     {
-      "name": "Blake Cashman",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Isaiah Rodgers",
-      "position": "CB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_13_HOU_PIT",
    "game_type": "REG",
