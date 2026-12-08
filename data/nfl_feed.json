@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T02:49:45Z",
+  "generated_at": "2026-12-08T08:00:36Z",
   "season": 2026,
-  "through_week": 12,
+  "through_week": 13,
   "source_files": [
    "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
    "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
@@ -73,7 +73,7 @@
    "ranks": {
     "off_epa": 14,
     "def_epa": 25,
-    "pass_off_epa": 16,
+    "pass_off_epa": 17,
     "pass_def_epa": 26,
     "rush_off_epa": 16,
     "rush_def_epa": 15
@@ -167,7 +167,7 @@
     "def_epa": 16,
     "pass_off_epa": 2,
     "pass_def_epa": 13,
-    "rush_off_epa": 26,
+    "rush_off_epa": 27,
     "rush_def_epa": 30
    },
    "primary_qb": "Joe Burrow"
@@ -190,28 +190,28 @@
     "def_epa": 9,
     "pass_off_epa": 19,
     "pass_def_epa": 11,
-    "rush_off_epa": 28,
+    "rush_off_epa": 29,
     "rush_def_epa": 9
    },
    "primary_qb": "Deshaun Watson"
   },
   "DAL": {
-   "elo": 1459.1,
-   "games": 12,
-   "record": "5-7",
-   "pf_pg": 31.2,
-   "pa_pg": 29.2,
-   "last5_margin": 3.0,
-   "off_epa": 0.138,
-   "pass_off_epa": 0.19,
-   "rush_off_epa": 0.063,
-   "def_epa": 0.115,
-   "pass_def_epa": 0.178,
-   "rush_def_epa": 0.037,
+   "elo": 1446.3,
+   "games": 13,
+   "record": "5-8",
+   "pf_pg": 29.6,
+   "pa_pg": 29.8,
+   "last5_margin": -1.6,
+   "off_epa": 0.119,
+   "pass_off_epa": 0.171,
+   "rush_off_epa": 0.044,
+   "def_epa": 0.121,
+   "pass_def_epa": 0.186,
+   "rush_def_epa": 0.047,
    "ranks": {
     "off_epa": 2,
     "def_epa": 32,
-    "pass_off_epa": 4,
+    "pass_off_epa": 5,
     "pass_def_epa": 29,
     "rush_off_epa": 3,
     "rush_def_epa": 32
@@ -232,7 +232,7 @@
    "pass_def_epa": -0.011,
    "rush_def_epa": -0.014,
    "ranks": {
-    "off_epa": 19,
+    "off_epa": 20,
     "def_epa": 12,
     "pass_off_epa": 20,
     "pass_def_epa": 12,
@@ -305,7 +305,7 @@
     "def_epa": 13,
     "pass_off_epa": 9,
     "pass_def_epa": 15,
-    "rush_off_epa": 25,
+    "rush_off_epa": 26,
     "rush_def_epa": 8
    },
    "primary_qb": "C.J. Stroud"
@@ -371,8 +371,8 @@
    "rush_def_epa": -0.034,
    "ranks": {
     "off_epa": 4,
-    "def_epa": 2,
-    "pass_off_epa": 5,
+    "def_epa": 3,
+    "pass_off_epa": 4,
     "pass_def_epa": 1,
     "rush_off_epa": 6,
     "rush_def_epa": 10
@@ -394,7 +394,7 @@
    "rush_def_epa": -0.076,
    "ranks": {
     "off_epa": 8,
-    "def_epa": 3,
+    "def_epa": 4,
     "pass_off_epa": 12,
     "pass_def_epa": 6,
     "rush_off_epa": 7,
@@ -489,7 +489,7 @@
     "def_epa": 5,
     "pass_off_epa": 23,
     "pass_def_epa": 2,
-    "rush_off_epa": 24,
+    "rush_off_epa": 25,
     "rush_def_epa": 14
    },
    "primary_qb": "Kyler Murray"
@@ -535,7 +535,7 @@
     "def_epa": 21,
     "pass_off_epa": 21,
     "pass_def_epa": 21,
-    "rush_off_epa": 27,
+    "rush_off_epa": 28,
     "rush_def_epa": 18
    },
    "primary_qb": "Tyler Shough"
@@ -556,7 +556,7 @@
    "ranks": {
     "off_epa": 16,
     "def_epa": 15,
-    "pass_off_epa": 17,
+    "pass_off_epa": 18,
     "pass_def_epa": 14,
     "rush_off_epa": 21,
     "rush_def_epa": 23
@@ -623,37 +623,37 @@
    "pass_def_epa": -0.03,
    "rush_def_epa": -0.062,
    "ranks": {
-    "off_epa": 21,
+    "off_epa": 22,
     "def_epa": 7,
     "pass_off_epa": 25,
     "pass_def_epa": 8,
     "rush_off_epa": 14,
-    "rush_def_epa": 6
+    "rush_def_epa": 7
    },
    "primary_qb": "Aaron Rodgers"
   },
   "SEA": {
-   "elo": 1637.1,
-   "games": 11,
-   "record": "6-5",
-   "pf_pg": 21.8,
-   "pa_pg": 17.7,
-   "last5_margin": 3.8,
-   "off_epa": -0.024,
-   "pass_off_epa": 0.038,
-   "rush_off_epa": -0.095,
-   "def_epa": -0.073,
-   "pass_def_epa": -0.085,
-   "rush_def_epa": -0.058,
+   "elo": 1649.9,
+   "games": 12,
+   "record": "7-5",
+   "pf_pg": 23.0,
+   "pa_pg": 17.1,
+   "last5_margin": 5.6,
+   "off_epa": -0.006,
+   "pass_off_epa": 0.053,
+   "rush_off_epa": -0.069,
+   "def_epa": -0.08,
+   "pass_def_epa": -0.088,
+   "rush_def_epa": -0.069,
    "ranks": {
-    "off_epa": 22,
-    "def_epa": 4,
-    "pass_off_epa": 18,
+    "off_epa": 19,
+    "def_epa": 2,
+    "pass_off_epa": 16,
     "pass_def_epa": 3,
-    "rush_off_epa": 29,
-    "rush_def_epa": 7
+    "rush_off_epa": 24,
+    "rush_def_epa": 5
    },
-   "primary_qb": "Drew Lock"
+   "primary_qb": "Sam Darnold"
   },
   "SF": {
    "elo": 1700.7,
@@ -674,7 +674,7 @@
     "pass_off_epa": 1,
     "pass_def_epa": 16,
     "rush_off_epa": 2,
-    "rush_def_epa": 5
+    "rush_def_epa": 6
    },
    "primary_qb": "Brock Purdy"
   },
@@ -715,7 +715,7 @@
    "pass_def_epa": 0.195,
    "rush_def_epa": 0.012,
    "ranks": {
-    "off_epa": 20,
+    "off_epa": 21,
     "def_epa": 31,
     "pass_off_epa": 24,
     "pass_def_epa": 30,
@@ -749,74 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_13_DAL_SEA",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-07",
-   "gametime": "20:15",
-   "away": "DAL",
-   "home": "SEA",
-   "location": "Home",
-   "away_rest": 11,
-   "home_rest": 8,
-   "away_qb_name": "Dak Prescott",
-   "home_qb_name": "Sam Darnold",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Jake Ferguson",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Jonathan Mingo",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "KaVontae Turpin",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "LT Overton",
-      "position": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "TJ Bass",
-      "position": "G",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Abraham Lucas",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Anthony Bradford",
-      "position": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Jadarian Price",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Jarran Reed",
-      "position": "DT",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_14_MIN_NE",
    "game_type": "REG",
