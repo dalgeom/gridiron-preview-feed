@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T03:59:47Z",
+  "generated_at": "2026-12-08T02:49:45Z",
   "season": 2026,
   "through_week": 12,
   "source_files": [
@@ -96,7 +96,7 @@
    "ranks": {
     "off_epa": 5,
     "def_epa": 11,
-    "pass_off_epa": 9,
+    "pass_off_epa": 8,
     "pass_def_epa": 10,
     "rush_off_epa": 1,
     "rush_def_epa": 20
@@ -166,8 +166,8 @@
     "off_epa": 6,
     "def_epa": 16,
     "pass_off_epa": 2,
-    "pass_def_epa": 14,
-    "rush_off_epa": 25,
+    "pass_def_epa": 13,
+    "rush_off_epa": 26,
     "rush_def_epa": 30
    },
    "primary_qb": "Joe Burrow"
@@ -186,12 +186,12 @@
    "pass_def_epa": -0.015,
    "rush_def_epa": -0.035,
    "ranks": {
-    "off_epa": 22,
+    "off_epa": 23,
     "def_epa": 9,
     "pass_off_epa": 19,
     "pass_def_epa": 11,
     "rush_off_epa": 28,
-    "rush_def_epa": 8
+    "rush_def_epa": 9
    },
    "primary_qb": "Deshaun Watson"
   },
@@ -233,7 +233,7 @@
    "rush_def_epa": -0.014,
    "ranks": {
     "off_epa": 19,
-    "def_epa": 13,
+    "def_epa": 12,
     "pass_off_epa": 20,
     "pass_def_epa": 12,
     "rush_off_epa": 19,
@@ -288,25 +288,25 @@
    "primary_qb": "Jordan Love"
   },
   "HOU": {
-   "elo": 1547.6,
-   "games": 11,
-   "record": "5-6",
-   "pf_pg": 25.9,
-   "pa_pg": 22.3,
-   "last5_margin": 7.8,
-   "off_epa": 0.038,
-   "pass_off_epa": 0.119,
-   "rush_off_epa": -0.082,
-   "def_epa": -0.013,
-   "pass_def_epa": 0.002,
-   "rush_def_epa": -0.035,
+   "elo": 1536.8,
+   "games": 12,
+   "record": "5-7",
+   "pf_pg": 24.6,
+   "pa_pg": 21.5,
+   "last5_margin": 8.4,
+   "off_epa": 0.037,
+   "pass_off_epa": 0.114,
+   "rush_off_epa": -0.08,
+   "def_epa": -0.006,
+   "pass_def_epa": 0.023,
+   "rush_def_epa": -0.045,
    "ranks": {
     "off_epa": 12,
-    "def_epa": 12,
-    "pass_off_epa": 8,
-    "pass_def_epa": 13,
-    "rush_off_epa": 26,
-    "rush_def_epa": 9
+    "def_epa": 13,
+    "pass_off_epa": 9,
+    "pass_def_epa": 15,
+    "rush_off_epa": 25,
+    "rush_def_epa": 8
    },
    "primary_qb": "C.J. Stroud"
   },
@@ -328,7 +328,7 @@
     "def_epa": 22,
     "pass_off_epa": 32,
     "pass_def_epa": 19,
-    "rush_off_epa": 13,
+    "rush_off_epa": 12,
     "rush_def_epa": 27
    },
    "primary_qb": "Daniel Jones"
@@ -557,7 +557,7 @@
     "off_epa": 16,
     "def_epa": 15,
     "pass_off_epa": 17,
-    "pass_def_epa": 15,
+    "pass_def_epa": 14,
     "rush_off_epa": 21,
     "rush_def_epa": 23
    },
@@ -610,24 +610,24 @@
    "primary_qb": "Jalen Hurts"
   },
   "PIT": {
-   "elo": 1570.3,
-   "games": 11,
-   "record": "7-4",
-   "pf_pg": 21.9,
-   "pa_pg": 18.7,
-   "last5_margin": 5.2,
-   "off_epa": -0.034,
-   "pass_off_epa": -0.061,
-   "rush_off_epa": 0.008,
-   "def_epa": -0.048,
-   "pass_def_epa": -0.04,
+   "elo": 1581.0,
+   "games": 12,
+   "record": "8-4",
+   "pf_pg": 21.2,
+   "pa_pg": 18.0,
+   "last5_margin": 4.6,
+   "off_epa": -0.024,
+   "pass_off_epa": -0.036,
+   "rush_off_epa": -0.007,
+   "def_epa": -0.042,
+   "pass_def_epa": -0.03,
    "rush_def_epa": -0.062,
    "ranks": {
-    "off_epa": 23,
+    "off_epa": 21,
     "def_epa": 7,
     "pass_off_epa": 25,
     "pass_def_epa": 8,
-    "rush_off_epa": 12,
+    "rush_off_epa": 14,
     "rush_def_epa": 6
    },
    "primary_qb": "Aaron Rodgers"
@@ -646,7 +646,7 @@
    "pass_def_epa": -0.085,
    "rush_def_epa": -0.058,
    "ranks": {
-    "off_epa": 21,
+    "off_epa": 22,
     "def_epa": 4,
     "pass_off_epa": 18,
     "pass_def_epa": 3,
@@ -719,7 +719,7 @@
     "def_epa": 31,
     "pass_off_epa": 24,
     "pass_def_epa": 30,
-    "rush_off_epa": 14,
+    "rush_off_epa": 13,
     "rush_def_epa": 26
    },
    "primary_qb": "Cam Ward"
@@ -749,64 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_13_HOU_PIT",
-   "game_type": "REG",
-   "week": 13,
-   "gameday": "2026-12-06",
-   "gametime": "20:20",
-   "away": "HOU",
-   "home": "PIT",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 9,
-   "away_qb_name": "C.J. Stroud",
-   "home_qb_name": "Mason Rudolph",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Danielle Hunter",
-      "position": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Jacob Hummel",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Jake Hansen",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Kayshon Boutte",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Nikko Remigio",
-      "position": "WR",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Brandin Echols",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jack Sawyer",
-      "position": "LB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_13_DAL_SEA",
    "game_type": "REG",
