@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T03:58:01Z",
+  "generated_at": "2026-12-10T11:04:53Z",
   "season": 2026,
   "through_week": 13,
   "source_files": [
@@ -766,8 +766,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Andrew Van Ginkel",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Isaiah Rodgers",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Myles Price",
+      "position": "WR",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Drake Maye",
+      "position": "QB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
