@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T06:23:50Z",
+  "generated_at": "2026-12-12T12:09:40Z",
   "season": 2026,
   "through_week": 13,
   "source_files": [
@@ -766,8 +766,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Beaux Collins",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Billy Bowman Jr.",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "LaCale London",
+      "position": "DT",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Quinshon Judkins",
+      "position": "RB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -787,8 +809,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Colston Loveland",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Josh Blackwell",
+      "position": "CB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Jared Wayne",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Austin Jackson",
+      "position": "T",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Trey Moore",
+      "position": "LB",
+      "status": "Doubtful"
+     },
+     {
+      "name": "Malik Willis",
+      "position": "QB",
+      "status": "Questionable"
+     }
+    ]
    }
   },
   {
@@ -809,7 +868,13 @@
    "wind": null,
    "injuries": {
     "away": [],
-    "home": []
+    "home": [
+     {
+      "name": "Blake Freeland",
+      "position": "T",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -829,8 +894,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Aireontae Ersery",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Jake Hansen",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Trent Brown",
+      "position": "T",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Antonio Williams",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Charles Omenihu",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Luke McCaffrey",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -850,8 +952,45 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Arden Key",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Will Mallory",
+      "position": "TE",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Jeremiah Trotter Jr.",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Jonathan Jones",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Kelee Ringo",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Riq Woolen",
+      "position": "CB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -871,7 +1010,18 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
+    "away": [
+     {
+      "name": "L'Jarius Sneed",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Omarr Norman-Lott",
+      "position": "DT",
+      "status": "Out"
+     }
+    ],
     "home": []
    }
   },
@@ -892,8 +1042,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Barion Brown",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "CJ Donaldson",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Martin Emerson",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Tyler Shough",
+      "position": "QB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Patrick Jones II",
+      "position": "LB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -913,8 +1090,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Antoine Winfield Jr.",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Justin Skule",
+      "position": "T",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Trey Hendrickson",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Rashod Bateman",
+      "position": "WR",
+      "status": "Doubtful"
+     }
+    ]
    }
   },
   {
@@ -934,8 +1133,35 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Dan Moore Jr.",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Truman Jones",
+      "position": "DE",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Joe Bachie",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Penei Sewell",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Tyler Lacy",
+      "position": "DE",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -955,8 +1181,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Daiyan Henley",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Darrell Luter Jr.",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "JJ Pegues",
+      "position": "DT",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
@@ -976,7 +1224,18 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
+    "away": [
+     {
+      "name": "Omar Speights",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Josh Wallace",
+      "position": "CB",
+      "status": "Doubtful"
+     }
+    ],
     "home": []
    }
   },
@@ -998,7 +1257,23 @@
    "wind": null,
    "injuries": {
     "away": [],
-    "home": []
+    "home": [
+     {
+      "name": "Abraham Lucas",
+      "position": "T",
+      "status": "Out"
+     },
+     {
+      "name": "Nehemiah Pritchett",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jarran Reed",
+      "position": "DT",
+      "status": "Doubtful"
+     }
+    ]
    }
   },
   {
@@ -1018,8 +1293,25 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Greg Rousseau",
+      "position": "LB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Collin Oliver",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Skyy Moore",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
