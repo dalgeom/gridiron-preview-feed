@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-13T05:06:20Z",
+  "generated_at": "2026-12-13T09:53:59Z",
   "season": 2026,
   "through_week": 13,
   "source_files": [
@@ -1331,8 +1331,30 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Brandin Echols",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Donte Kent",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Jack Sawyer",
+      "position": "LB",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Parker Washington",
+      "position": "WR",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
