@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T04:10:41Z",
+  "generated_at": "2026-12-14T10:29:00Z",
   "season": 2026,
   "through_week": 13,
   "source_files": [
@@ -30,7 +30,7 @@
     "pass_off_epa": 26,
     "pass_def_epa": 31,
     "rush_off_epa": 18,
-    "rush_def_epa": 14
+    "rush_def_epa": 15
    },
    "primary_qb": "Jacoby Brissett"
   },
@@ -71,7 +71,7 @@
    "pass_def_epa": 0.116,
    "rush_def_epa": -0.028,
    "ranks": {
-    "off_epa": 12,
+    "off_epa": 13,
     "def_epa": 25,
     "pass_off_epa": 15,
     "pass_def_epa": 26,
@@ -81,25 +81,25 @@
    "primary_qb": "Lamar Jackson"
   },
   "BUF": {
-   "elo": 1698.1,
-   "games": 12,
-   "record": "10-2",
-   "pf_pg": 29.2,
-   "pa_pg": 20.3,
-   "last5_margin": 10.8,
-   "off_epa": 0.105,
-   "pass_off_epa": 0.115,
-   "rush_off_epa": 0.094,
-   "def_epa": -0.02,
-   "pass_def_epa": -0.025,
-   "rush_def_epa": -0.01,
+   "elo": 1707.6,
+   "games": 13,
+   "record": "11-2",
+   "pf_pg": 30.0,
+   "pa_pg": 21.6,
+   "last5_margin": 8.0,
+   "off_epa": 0.116,
+   "pass_off_epa": 0.149,
+   "rush_off_epa": 0.084,
+   "def_epa": 0.004,
+   "pass_def_epa": 0.001,
+   "rush_def_epa": 0.008,
    "ranks": {
-    "off_epa": 4,
-    "def_epa": 10,
-    "pass_off_epa": 8,
-    "pass_def_epa": 11,
+    "off_epa": 3,
+    "def_epa": 14,
+    "pass_off_epa": 6,
+    "pass_def_epa": 12,
     "rush_off_epa": 1,
-    "rush_def_epa": 19
+    "rush_def_epa": 26
    },
    "primary_qb": "Josh Allen"
   },
@@ -140,7 +140,7 @@
    "pass_def_epa": -0.064,
    "rush_def_epa": 0.008,
    "ranks": {
-    "off_epa": 10,
+    "off_epa": 11,
     "def_epa": 7,
     "pass_off_epa": 12,
     "pass_def_epa": 5,
@@ -166,7 +166,7 @@
     "off_epa": 6,
     "def_epa": 15,
     "pass_off_epa": 3,
-    "pass_def_epa": 13,
+    "pass_def_epa": 11,
     "rush_off_epa": 27,
     "rush_def_epa": 30
    },
@@ -187,9 +187,9 @@
    "rush_def_epa": -0.036,
    "ranks": {
     "off_epa": 22,
-    "def_epa": 12,
+    "def_epa": 10,
     "pass_off_epa": 18,
-    "pass_def_epa": 12,
+    "pass_def_epa": 10,
     "rush_off_epa": 24,
     "rush_def_epa": 10
    },
@@ -233,7 +233,7 @@
    "rush_def_epa": -0.012,
    "ranks": {
     "off_epa": 21,
-    "def_epa": 11,
+    "def_epa": 9,
     "pass_off_epa": 20,
     "pass_def_epa": 9,
     "rush_off_epa": 19,
@@ -255,7 +255,7 @@
    "pass_def_epa": 0.074,
    "rush_def_epa": -0.014,
    "ranks": {
-    "off_epa": 3,
+    "off_epa": 4,
     "def_epa": 23,
     "pass_off_epa": 2,
     "pass_def_epa": 20,
@@ -265,25 +265,25 @@
    "primary_qb": "Jared Goff"
   },
   "GB": {
-   "elo": 1548.1,
-   "games": 12,
-   "record": "7-5",
-   "pf_pg": 22.7,
-   "pa_pg": 22.2,
-   "last5_margin": 1.2,
-   "off_epa": 0.019,
-   "pass_off_epa": 0.12,
-   "rush_off_epa": -0.159,
-   "def_epa": -0.024,
-   "pass_def_epa": -0.026,
-   "rush_def_epa": -0.021,
+   "elo": 1538.6,
+   "games": 13,
+   "record": "7-6",
+   "pf_pg": 23.8,
+   "pa_pg": 23.6,
+   "last5_margin": -1.0,
+   "off_epa": 0.04,
+   "pass_off_epa": 0.136,
+   "rush_off_epa": -0.126,
+   "def_epa": -0.003,
+   "pass_def_epa": 0.014,
+   "rush_def_epa": -0.024,
    "ranks": {
-    "off_epa": 13,
-    "def_epa": 9,
-    "pass_off_epa": 7,
-    "pass_def_epa": 10,
-    "rush_off_epa": 32,
-    "rush_def_epa": 15
+    "off_epa": 10,
+    "def_epa": 12,
+    "pass_off_epa": 8,
+    "pass_def_epa": 14,
+    "rush_off_epa": 31,
+    "rush_def_epa": 14
    },
    "primary_qb": "Jordan Love"
   },
@@ -301,12 +301,12 @@
    "pass_def_epa": 0.01,
    "rush_def_epa": -0.009,
    "ranks": {
-    "off_epa": 11,
-    "def_epa": 14,
+    "off_epa": 12,
+    "def_epa": 13,
     "pass_off_epa": 9,
-    "pass_def_epa": 14,
+    "pass_def_epa": 13,
     "rush_off_epa": 29,
-    "rush_def_epa": 21
+    "rush_def_epa": 20
    },
    "primary_qb": "C.J. Stroud"
   },
@@ -329,7 +329,7 @@
     "pass_off_epa": 32,
     "pass_def_epa": 16,
     "rush_off_epa": 11,
-    "rush_def_epa": 24
+    "rush_def_epa": 23
    },
    "primary_qb": "Daniel Jones"
   },
@@ -349,7 +349,7 @@
    "ranks": {
     "off_epa": 7,
     "def_epa": 2,
-    "pass_off_epa": 6,
+    "pass_off_epa": 7,
     "pass_def_epa": 4,
     "rush_off_epa": 6,
     "rush_def_epa": 1
@@ -443,7 +443,7 @@
     "def_epa": 30,
     "pass_off_epa": 10,
     "pass_def_epa": 28,
-    "rush_off_epa": 31,
+    "rush_off_epa": 32,
     "rush_def_epa": 31
    },
    "primary_qb": "Kirk Cousins"
@@ -536,7 +536,7 @@
     "pass_off_epa": 21,
     "pass_def_epa": 25,
     "rush_off_epa": 28,
-    "rush_def_epa": 25
+    "rush_def_epa": 24
    },
    "primary_qb": "Tyler Shough"
   },
@@ -559,7 +559,7 @@
     "pass_off_epa": 19,
     "pass_def_epa": 17,
     "rush_off_epa": 20,
-    "rush_def_epa": 23
+    "rush_def_epa": 22
    },
    "primary_qb": "J.J. McCarthy"
   },
@@ -670,7 +670,7 @@
    "rush_def_epa": -0.064,
    "ranks": {
     "off_epa": 1,
-    "def_epa": 13,
+    "def_epa": 11,
     "pass_off_epa": 1,
     "pass_def_epa": 15,
     "rush_off_epa": 2,
@@ -697,7 +697,7 @@
     "pass_off_epa": 27,
     "pass_def_epa": 7,
     "rush_off_epa": 8,
-    "rush_def_epa": 22
+    "rush_def_epa": 21
    },
    "primary_qb": "Baker Mayfield"
   },
@@ -720,7 +720,7 @@
     "pass_off_epa": 22,
     "pass_def_epa": 32,
     "rush_off_epa": 12,
-    "rush_def_epa": 26
+    "rush_def_epa": 25
    },
    "primary_qb": "Cam Ward"
   },
@@ -743,50 +743,12 @@
     "pass_off_epa": 23,
     "pass_def_epa": 18,
     "rush_off_epa": 5,
-    "rush_def_epa": 20
+    "rush_def_epa": 19
    },
    "primary_qb": "Jayden Daniels"
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_14_BUF_GB",
-   "game_type": "REG",
-   "week": 14,
-   "gameday": "2026-12-13",
-   "gametime": "20:20",
-   "away": "BUF",
-   "home": "GB",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": "Josh Allen",
-   "home_qb_name": "Jordan Love",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Greg Rousseau",
-      "position": "LB",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Collin Oliver",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Skyy Moore",
-      "position": "WR",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_14_PIT_JAX",
    "game_type": "REG",
