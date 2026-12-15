@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T10:29:00Z",
+  "generated_at": "2026-12-15T10:38:06Z",
   "season": 2026,
-  "through_week": 13,
+  "through_week": 14,
   "source_files": [
    "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
    "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
@@ -29,7 +29,7 @@
     "def_epa": 29,
     "pass_off_epa": 26,
     "pass_def_epa": 31,
-    "rush_off_epa": 18,
+    "rush_off_epa": 17,
     "rush_def_epa": 15
    },
    "primary_qb": "Jacoby Brissett"
@@ -53,7 +53,7 @@
     "pass_off_epa": 31,
     "pass_def_epa": 27,
     "rush_off_epa": 10,
-    "rush_def_epa": 7
+    "rush_def_epa": 6
    },
    "primary_qb": "Michael Penix Jr."
   },
@@ -75,7 +75,7 @@
     "def_epa": 25,
     "pass_off_epa": 15,
     "pass_def_epa": 26,
-    "rush_off_epa": 15,
+    "rush_off_epa": 14,
     "rush_def_epa": 13
    },
    "primary_qb": "Lamar Jackson"
@@ -144,7 +144,7 @@
     "def_epa": 7,
     "pass_off_epa": 12,
     "pass_def_epa": 5,
-    "rush_off_epa": 17,
+    "rush_off_epa": 16,
     "rush_def_epa": 27
    },
    "primary_qb": "Caleb Williams"
@@ -235,7 +235,7 @@
     "off_epa": 21,
     "def_epa": 9,
     "pass_off_epa": 20,
-    "pass_def_epa": 9,
+    "pass_def_epa": 8,
     "rush_off_epa": 19,
     "rush_def_epa": 18
    },
@@ -280,7 +280,7 @@
    "ranks": {
     "off_epa": 10,
     "def_epa": 12,
-    "pass_off_epa": 8,
+    "pass_off_epa": 7,
     "pass_def_epa": 14,
     "rush_off_epa": 31,
     "rush_def_epa": 14
@@ -334,24 +334,24 @@
    "primary_qb": "Daniel Jones"
   },
   "JAX": {
-   "elo": 1610.0,
-   "games": 12,
-   "record": "8-4",
-   "pf_pg": 27.8,
-   "pa_pg": 17.8,
-   "last5_margin": 6.8,
-   "off_epa": 0.091,
-   "pass_off_epa": 0.139,
-   "rush_off_epa": 0.034,
-   "def_epa": -0.084,
-   "pass_def_epa": -0.078,
-   "rush_def_epa": -0.092,
+   "elo": 1632.3,
+   "games": 13,
+   "record": "9-4",
+   "pf_pg": 27.7,
+   "pa_pg": 17.2,
+   "last5_margin": 5.8,
+   "off_epa": 0.084,
+   "pass_off_epa": 0.134,
+   "rush_off_epa": 0.025,
+   "def_epa": -0.1,
+   "pass_def_epa": -0.094,
+   "rush_def_epa": -0.108,
    "ranks": {
     "off_epa": 7,
-    "def_epa": 2,
-    "pass_off_epa": 7,
+    "def_epa": 1,
+    "pass_off_epa": 8,
     "pass_def_epa": 4,
-    "rush_off_epa": 6,
+    "rush_off_epa": 8,
     "rush_def_epa": 1
    },
    "primary_qb": "Trevor Lawrence"
@@ -374,7 +374,7 @@
     "def_epa": 4,
     "pass_off_epa": 5,
     "pass_def_epa": 2,
-    "rush_off_epa": 7,
+    "rush_off_epa": 6,
     "rush_def_epa": 12
    },
    "primary_qb": "Patrick Mahomes"
@@ -512,7 +512,7 @@
     "def_epa": 17,
     "pass_off_epa": 16,
     "pass_def_epa": 21,
-    "rush_off_epa": 16,
+    "rush_off_epa": 15,
     "rush_def_epa": 8
    },
    "primary_qb": "Drake Maye"
@@ -531,7 +531,7 @@
    "pass_def_epa": 0.112,
    "rush_def_epa": 0.004,
    "ranks": {
-    "off_epa": 24,
+    "off_epa": 23,
     "def_epa": 26,
     "pass_off_epa": 21,
     "pass_def_epa": 25,
@@ -610,25 +610,25 @@
    "primary_qb": "Jalen Hurts"
   },
   "PIT": {
-   "elo": 1581.0,
-   "games": 12,
-   "record": "8-4",
-   "pf_pg": 21.2,
-   "pa_pg": 18.0,
-   "last5_margin": 4.6,
-   "off_epa": -0.024,
-   "pass_off_epa": -0.036,
-   "rush_off_epa": -0.007,
-   "def_epa": -0.042,
-   "pass_def_epa": -0.03,
-   "rush_def_epa": -0.062,
+   "elo": 1558.7,
+   "games": 13,
+   "record": "8-5",
+   "pf_pg": 20.2,
+   "pa_pg": 18.7,
+   "last5_margin": -3.2,
+   "off_epa": -0.044,
+   "pass_off_epa": -0.054,
+   "rush_off_epa": -0.028,
+   "def_epa": -0.039,
+   "pass_def_epa": -0.025,
+   "rush_def_epa": -0.061,
    "ranks": {
-    "off_epa": 23,
+    "off_epa": 25,
     "def_epa": 6,
     "pass_off_epa": 25,
-    "pass_def_epa": 8,
-    "rush_off_epa": 14,
-    "rush_def_epa": 6
+    "pass_def_epa": 9,
+    "rush_off_epa": 18,
+    "rush_def_epa": 7
    },
    "primary_qb": "Aaron Rodgers"
   },
@@ -647,7 +647,7 @@
    "rush_def_epa": -0.064,
    "ranks": {
     "off_epa": 15,
-    "def_epa": 1,
+    "def_epa": 2,
     "pass_off_epa": 11,
     "pass_def_epa": 3,
     "rush_off_epa": 25,
@@ -692,11 +692,11 @@
    "pass_def_epa": -0.053,
    "rush_def_epa": -0.007,
    "ranks": {
-    "off_epa": 25,
+    "off_epa": 24,
     "def_epa": 8,
     "pass_off_epa": 27,
     "pass_def_epa": 7,
-    "rush_off_epa": 8,
+    "rush_off_epa": 7,
     "rush_def_epa": 21
    },
    "primary_qb": "Baker Mayfield"
@@ -749,49 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_14_PIT_JAX",
-   "game_type": "REG",
-   "week": 14,
-   "gameday": "2026-12-14",
-   "gametime": "20:15",
-   "away": "PIT",
-   "home": "JAX",
-   "location": "Home",
-   "away_rest": 8,
-   "home_rest": 8,
-   "away_qb_name": "Mason Rudolph",
-   "home_qb_name": "Trevor Lawrence",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Brandin Echols",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Donte Kent",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jack Sawyer",
-      "position": "LB",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Parker Washington",
-      "position": "WR",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_15_SF_LAC",
    "game_type": "REG",
@@ -1213,6 +1170,48 @@
    }
   },
   {
+   "game_id": "2026_16_CIN_IND",
+   "game_type": "REG",
+   "week": 16,
+   "gameday": "2026-12-26",
+   "gametime": "16:30",
+   "away": "CIN",
+   "home": "IND",
+   "location": "Home",
+   "away_rest": 7,
+   "home_rest": 7,
+   "away_qb_name": null,
+   "home_qb_name": null,
+   "roof": null,
+   "temp": null,
+   "wind": null,
+   "injuries": {
+    "away": [],
+    "home": []
+   }
+  },
+  {
+   "game_id": "2026_16_WAS_MIN",
+   "game_type": "REG",
+   "week": 16,
+   "gameday": "2026-12-26",
+   "gametime": "20:00",
+   "away": "WAS",
+   "home": "MIN",
+   "location": "Home",
+   "away_rest": 7,
+   "home_rest": 7,
+   "away_qb_name": null,
+   "home_qb_name": null,
+   "roof": "dome",
+   "temp": null,
+   "wind": null,
+   "injuries": {
+    "away": [],
+    "home": []
+   }
+  },
+  {
    "game_id": "2026_16_ARI_NO",
    "game_type": "REG",
    "week": 16,
@@ -1247,27 +1246,6 @@
    "away_qb_name": null,
    "home_qb_name": null,
    "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [],
-    "home": []
-   }
-  },
-  {
-   "game_id": "2026_16_CIN_IND",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-27",
-   "gametime": "13:00",
-   "away": "CIN",
-   "home": "IND",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": null,
-   "home_qb_name": null,
-   "roof": null,
    "temp": null,
    "wind": null,
    "injuries": {
@@ -1352,27 +1330,6 @@
    "away_qb_name": null,
    "home_qb_name": null,
    "roof": null,
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [],
-    "home": []
-   }
-  },
-  {
-   "game_id": "2026_16_WAS_MIN",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-27",
-   "gametime": "13:00",
-   "away": "WAS",
-   "home": "MIN",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": null,
-   "home_qb_name": null,
-   "roof": "dome",
    "temp": null,
    "wind": null,
    "injuries": {
