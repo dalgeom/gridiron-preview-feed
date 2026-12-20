@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T17:28:36Z",
+  "generated_at": "2026-12-20T01:40:26Z",
   "season": 2026,
   "through_week": 14,
   "source_files": [
@@ -587,11 +587,11 @@
    "primary_qb": "Geno Smith"
   },
   "PHI": {
-   "elo": 1373.8,
-   "games": 13,
-   "record": "4-9",
-   "pf_pg": 18.8,
-   "pa_pg": 26.2,
+   "elo": 1365.9,
+   "games": 14,
+   "record": "4-10",
+   "pf_pg": 18.6,
+   "pa_pg": 26.1,
    "last5_margin": -6.4,
    "off_epa": -0.095,
    "pass_off_epa": -0.116,
@@ -607,7 +607,7 @@
     "rush_off_epa": 23,
     "rush_def_epa": 29
    },
-   "primary_qb": "Jalen Hurts"
+   "primary_qb": "Joe Milton III"
   },
   "PIT": {
    "elo": 1558.7,
@@ -633,12 +633,12 @@
    "primary_qb": "Aaron Rodgers"
   },
   "SEA": {
-   "elo": 1664.4,
-   "games": 13,
-   "record": "8-5",
+   "elo": 1672.2,
+   "games": 14,
+   "record": "9-5",
    "pf_pg": 24.2,
-   "pa_pg": 16.5,
-   "last5_margin": 14.6,
+   "pa_pg": 16.6,
+   "last5_margin": 13.4,
    "off_epa": 0.011,
    "pass_off_epa": 0.088,
    "rush_off_epa": -0.069,
@@ -749,64 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_15_SEA_PHI",
-   "game_type": "REG",
-   "week": 15,
-   "gameday": "2026-12-19",
-   "gametime": "17:00",
-   "away": "SEA",
-   "home": "PHI",
-   "location": "Home",
-   "away_rest": 6,
-   "home_rest": 6,
-   "away_qb_name": "Sam Darnold",
-   "home_qb_name": "Joe Milton III",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "DeMarcus Lawrence",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Nehemiah Pritchett",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Ty Okada",
-      "position": "S",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Dallas Goedert",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Darius Cooper",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Kelee Ringo",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Riq Woolen",
-      "position": "CB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_15_CHI_BUF",
    "game_type": "REG",
