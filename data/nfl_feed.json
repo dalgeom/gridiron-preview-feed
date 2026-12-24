@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T03:00:18Z",
+  "generated_at": "2026-12-24T19:25:33Z",
   "season": 2026,
   "through_week": 15,
   "source_files": [
@@ -766,8 +766,60 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Ed Ingram",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Henry To'oTo'o",
+      "position": "LB",
+      "status": "Out"
+     },
+     {
+      "name": "Marlin Klein",
+      "position": "TE",
+      "status": "Out"
+     },
+     {
+      "name": "Tommy Togiai",
+      "position": "DT",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Byron Young",
+      "position": "DT",
+      "status": "Out"
+     },
+     {
+      "name": "Darius Cooper",
+      "position": "WR",
+      "status": "Out"
+     },
+     {
+      "name": "Joe Milton III",
+      "position": "QB",
+      "status": "Out"
+     },
+     {
+      "name": "Riq Woolen",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "status": "Out"
+     },
+     {
+      "name": "Will Shipley",
+      "position": "RB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
