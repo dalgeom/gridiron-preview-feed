@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T19:13:27Z",
+  "generated_at": "2026-12-26T02:45:51Z",
   "season": 2026,
   "through_week": 15,
   "source_files": [
@@ -81,12 +81,12 @@
    "primary_qb": "Lamar Jackson"
   },
   "BUF": {
-   "elo": 1722.5,
-   "games": 14,
-   "record": "12-2",
-   "pf_pg": 30.3,
-   "pa_pg": 22.1,
-   "last5_margin": 5.4,
+   "elo": 1736.3,
+   "games": 15,
+   "record": "13-2",
+   "pf_pg": 29.9,
+   "pa_pg": 21.9,
+   "last5_margin": 2.8,
    "off_epa": 0.126,
    "pass_off_epa": 0.167,
    "rush_off_epa": 0.086,
@@ -127,12 +127,12 @@
    "primary_qb": "Bryce Young"
   },
   "CHI": {
-   "elo": 1668.4,
-   "games": 14,
-   "record": "11-3",
-   "pf_pg": 27.5,
-   "pa_pg": 21.3,
-   "last5_margin": 6.0,
+   "elo": 1674.0,
+   "games": 15,
+   "record": "12-3",
+   "pf_pg": 27.1,
+   "pa_pg": 21.1,
+   "last5_margin": 4.8,
    "off_epa": 0.049,
    "pass_off_epa": 0.098,
    "rush_off_epa": -0.007,
@@ -219,12 +219,12 @@
    "primary_qb": "Dak Prescott"
   },
   "DEN": {
-   "elo": 1629.6,
-   "games": 14,
-   "record": "11-3",
-   "pf_pg": 24.1,
-   "pa_pg": 21.4,
-   "last5_margin": 5.2,
+   "elo": 1615.9,
+   "games": 15,
+   "record": "11-4",
+   "pf_pg": 23.8,
+   "pa_pg": 21.5,
+   "last5_margin": 1.6,
    "off_epa": 0.001,
    "pass_off_epa": 0.03,
    "rush_off_epa": -0.038,
@@ -265,12 +265,12 @@
    "primary_qb": "Jared Goff"
   },
   "GB": {
-   "elo": 1548.0,
-   "games": 14,
-   "record": "8-6",
-   "pf_pg": 24.1,
-   "pa_pg": 22.4,
-   "last5_margin": -0.4,
+   "elo": 1542.4,
+   "games": 15,
+   "record": "8-7",
+   "pf_pg": 23.7,
+   "pa_pg": 22.3,
+   "last5_margin": 3.2,
    "off_epa": 0.05,
    "pass_off_epa": 0.144,
    "rush_off_epa": -0.103,
@@ -749,117 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_16_GB_CHI",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-25",
-   "gametime": "13:00",
-   "away": "GB",
-   "home": "CHI",
-   "location": "Home",
-   "away_rest": 5,
-   "home_rest": 6,
-   "away_qb_name": "Jordan Love",
-   "home_qb_name": "Caleb Williams",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Brandon Cisse",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Collin Oliver",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Kamal Hadden",
-      "position": "CB",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Buddy Johnson",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Clark Phillips III",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Elijah Hicks",
-      "position": "S",
-      "status": "Out"
-     },
-     {
-      "name": "Kyler Gordon",
-      "position": "CB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
-  {
-   "game_id": "2026_16_BUF_DEN",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-25",
-   "gametime": "16:30",
-   "away": "BUF",
-   "home": "DEN",
-   "location": "Home",
-   "away_rest": 6,
-   "home_rest": 5,
-   "away_qb_name": "Josh Allen",
-   "home_qb_name": "Bo Nix",
-   "roof": "outdoors",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Greg Gaines",
-      "position": "DT",
-      "status": "Out"
-     },
-     {
-      "name": "Keleki Latu",
-      "position": "TE",
-      "status": "Out"
-     },
-     {
-      "name": "Landon Jackson",
-      "position": "DE",
-      "status": "Out"
-     },
-     {
-      "name": "Zane Durant",
-      "position": "DE",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Alex Singleton",
-      "position": "LB",
-      "status": "Out"
-     },
-     {
-      "name": "Jonathon Cooper",
-      "position": "LB",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_16_LA_SEA",
    "game_type": "REG",
