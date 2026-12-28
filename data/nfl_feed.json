@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T02:40:18Z",
+  "generated_at": "2026-12-28T23:13:18Z",
   "season": 2026,
   "through_week": 15,
   "source_files": [
@@ -121,7 +121,7 @@
     "def_epa": 16,
     "pass_off_epa": 8,
     "pass_def_epa": 16,
-    "rush_off_epa": 8,
+    "rush_off_epa": 9,
     "rush_def_epa": 26
    },
    "primary_qb": "Bryce Young"
@@ -196,23 +196,23 @@
    "primary_qb": "Deshaun Watson"
   },
   "DAL": {
-   "elo": 1437.0,
-   "games": 14,
-   "record": "5-9",
-   "pf_pg": 29.1,
+   "elo": 1426.8,
+   "games": 15,
+   "record": "5-10",
+   "pf_pg": 28.8,
    "pa_pg": 29.8,
    "last5_margin": -3.8,
-   "off_epa": 0.122,
-   "pass_off_epa": 0.164,
-   "rush_off_epa": 0.063,
-   "def_epa": 0.123,
-   "pass_def_epa": 0.189,
-   "rush_def_epa": 0.052,
+   "off_epa": 0.112,
+   "pass_off_epa": 0.151,
+   "rush_off_epa": 0.056,
+   "def_epa": 0.122,
+   "pass_def_epa": 0.172,
+   "rush_def_epa": 0.068,
    "ranks": {
     "off_epa": 3,
     "def_epa": 32,
     "pass_off_epa": 5,
-    "pass_def_epa": 31,
+    "pass_def_epa": 30,
     "rush_off_epa": 2,
     "rush_def_epa": 32
    },
@@ -328,30 +328,30 @@
     "def_epa": 20,
     "pass_off_epa": 32,
     "pass_def_epa": 19,
-    "rush_off_epa": 7,
+    "rush_off_epa": 8,
     "rush_def_epa": 25
    },
    "primary_qb": "Daniel Jones"
   },
   "JAX": {
-   "elo": 1647.8,
-   "games": 14,
-   "record": "10-4",
-   "pf_pg": 26.9,
-   "pa_pg": 16.6,
-   "last5_margin": 3.6,
-   "off_epa": 0.063,
-   "pass_off_epa": 0.106,
-   "rush_off_epa": 0.017,
-   "def_epa": -0.116,
-   "pass_def_epa": -0.112,
-   "rush_def_epa": -0.122,
+   "elo": 1658.0,
+   "games": 15,
+   "record": "11-4",
+   "pf_pg": 27.1,
+   "pa_pg": 17.1,
+   "last5_margin": 5.8,
+   "off_epa": 0.066,
+   "pass_off_epa": 0.094,
+   "rush_off_epa": 0.036,
+   "def_epa": -0.11,
+   "pass_def_epa": -0.103,
+   "rush_def_epa": -0.12,
    "ranks": {
     "off_epa": 8,
     "def_epa": 1,
-    "pass_off_epa": 9,
+    "pass_off_epa": 10,
     "pass_def_epa": 1,
-    "rush_off_epa": 10,
+    "rush_off_epa": 5,
     "rush_def_epa": 1
    },
    "primary_qb": "Trevor Lawrence"
@@ -374,7 +374,7 @@
     "def_epa": 2,
     "pass_off_epa": 7,
     "pass_def_epa": 2,
-    "rush_off_epa": 6,
+    "rush_off_epa": 7,
     "rush_def_epa": 5
    },
    "primary_qb": "Patrick Mahomes"
@@ -397,7 +397,7 @@
     "def_epa": 7,
     "pass_off_epa": 15,
     "pass_def_epa": 6,
-    "rush_off_epa": 5,
+    "rush_off_epa": 6,
     "rush_def_epa": 13
    },
    "primary_qb": "Matthew Stafford"
@@ -465,7 +465,7 @@
     "off_epa": 32,
     "def_epa": 28,
     "pass_off_epa": 31,
-    "pass_def_epa": 30,
+    "pass_def_epa": 31,
     "rush_off_epa": 21,
     "rush_def_epa": 8
    },
@@ -648,7 +648,7 @@
    "ranks": {
     "off_epa": 13,
     "def_epa": 3,
-    "pass_off_epa": 10,
+    "pass_off_epa": 9,
     "pass_def_epa": 3,
     "rush_off_epa": 24,
     "rush_def_epa": 6
@@ -742,51 +742,13 @@
     "def_epa": 21,
     "pass_off_epa": 22,
     "pass_def_epa": 22,
-    "rush_off_epa": 9,
+    "rush_off_epa": 10,
     "rush_def_epa": 18
    },
    "primary_qb": "Jayden Daniels"
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_16_JAX_DAL",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-27",
-   "gametime": "20:20",
-   "away": "JAX",
-   "home": "DAL",
-   "location": "Home",
-   "away_rest": 7,
-   "home_rest": 7,
-   "away_qb_name": "Trevor Lawrence",
-   "home_qb_name": "Dak Prescott",
-   "roof": null,
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "LeQuint Allen Jr.",
-      "position": "RB",
-      "status": "Out"
-     },
-     {
-      "name": "Zach Durfee",
-      "position": "DE",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Camden Brown",
-      "position": "WR",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_16_NYG_DET",
    "game_type": "REG",
