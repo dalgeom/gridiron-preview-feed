@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-29T04:33:44Z",
+  "generated_at": "2026-12-29T20:39:09Z",
   "season": 2026,
   "through_week": 16,
   "source_files": [
@@ -29,8 +29,8 @@
     "def_epa": 31,
     "pass_off_epa": 26,
     "pass_def_epa": 32,
-    "rush_off_epa": 23,
-    "rush_def_epa": 15
+    "rush_off_epa": 22,
+    "rush_def_epa": 16
    },
    "primary_qb": "Jacoby Brissett"
   },
@@ -52,7 +52,7 @@
     "def_epa": 26,
     "pass_off_epa": 30,
     "pass_def_epa": 27,
-    "rush_off_epa": 14,
+    "rush_off_epa": 13,
     "rush_def_epa": 4
    },
    "primary_qb": "Michael Penix Jr."
@@ -71,9 +71,9 @@
    "pass_def_epa": 0.071,
    "rush_def_epa": -0.036,
    "ranks": {
-    "off_epa": 20,
-    "def_epa": 17,
-    "pass_off_epa": 19,
+    "off_epa": 19,
+    "def_epa": 18,
+    "pass_off_epa": 18,
     "pass_def_epa": 23,
     "rush_off_epa": 17,
     "rush_def_epa": 12
@@ -95,7 +95,7 @@
    "rush_def_epa": 0.024,
    "ranks": {
     "off_epa": 2,
-    "def_epa": 19,
+    "def_epa": 20,
     "pass_off_epa": 3,
     "pass_def_epa": 15,
     "rush_off_epa": 1,
@@ -118,7 +118,7 @@
    "rush_def_epa": 0.016,
    "ranks": {
     "off_epa": 7,
-    "def_epa": 16,
+    "def_epa": 17,
     "pass_off_epa": 8,
     "pass_def_epa": 16,
     "rush_off_epa": 9,
@@ -144,7 +144,7 @@
     "def_epa": 11,
     "pass_off_epa": 12,
     "pass_def_epa": 9,
-    "rush_off_epa": 13,
+    "rush_off_epa": 12,
     "rush_def_epa": 24
    },
    "primary_qb": "Caleb Williams"
@@ -164,10 +164,10 @@
    "rush_def_epa": 0.041,
    "ranks": {
     "off_epa": 5,
-    "def_epa": 23,
+    "def_epa": 24,
     "pass_off_epa": 4,
     "pass_def_epa": 14,
-    "rush_off_epa": 22,
+    "rush_off_epa": 21,
     "rush_def_epa": 31
    },
    "primary_qb": "Joe Burrow"
@@ -234,7 +234,7 @@
    "ranks": {
     "off_epa": 16,
     "def_epa": 13,
-    "pass_off_epa": 18,
+    "pass_off_epa": 17,
     "pass_def_epa": 12,
     "rush_off_epa": 15,
     "rush_def_epa": 22
@@ -248,19 +248,19 @@
    "pf_pg": 27.9,
    "pa_pg": 21.9,
    "last5_margin": 4.2,
-   "off_epa": 0.105,
-   "pass_off_epa": 0.197,
-   "rush_off_epa": -0.001,
-   "def_epa": 0.033,
-   "pass_def_epa": 0.056,
-   "rush_def_epa": -0.011,
+   "off_epa": 0.095,
+   "pass_off_epa": 0.188,
+   "rush_off_epa": -0.014,
+   "def_epa": 0.02,
+   "pass_def_epa": 0.046,
+   "rush_def_epa": -0.027,
    "ranks": {
     "off_epa": 4,
-    "def_epa": 24,
+    "def_epa": 16,
     "pass_off_epa": 2,
-    "pass_def_epa": 21,
-    "rush_off_epa": 12,
-    "rush_def_epa": 20
+    "pass_def_epa": 20,
+    "rush_off_epa": 14,
+    "rush_def_epa": 15
    },
    "primary_qb": "Jared Goff"
   },
@@ -283,7 +283,7 @@
     "pass_off_epa": 6,
     "pass_def_epa": 10,
     "rush_off_epa": 31,
-    "rush_def_epa": 16
+    "rush_def_epa": 18
    },
    "primary_qb": "Jordan Love"
   },
@@ -301,12 +301,12 @@
    "pass_def_epa": -0.031,
    "rush_def_epa": -0.021,
    "ranks": {
-    "off_epa": 18,
+    "off_epa": 17,
     "def_epa": 8,
     "pass_off_epa": 14,
     "pass_def_epa": 8,
     "rush_off_epa": 30,
-    "rush_def_epa": 17
+    "rush_def_epa": 19
    },
    "primary_qb": "C.J. Stroud"
   },
@@ -325,7 +325,7 @@
    "rush_def_epa": 0.005,
    "ranks": {
     "off_epa": 27,
-    "def_epa": 20,
+    "def_epa": 21,
     "pass_off_epa": 32,
     "pass_def_epa": 19,
     "rush_off_epa": 8,
@@ -439,7 +439,7 @@
    "pass_def_epa": 0.152,
    "rush_def_epa": 0.021,
    "ranks": {
-    "off_epa": 19,
+    "off_epa": 18,
     "def_epa": 29,
     "pass_off_epa": 13,
     "pass_def_epa": 28,
@@ -466,7 +466,7 @@
     "def_epa": 28,
     "pass_off_epa": 31,
     "pass_def_epa": 31,
-    "rush_off_epa": 21,
+    "rush_off_epa": 20,
     "rush_def_epa": 8
    },
    "primary_qb": "Malik Willis"
@@ -509,7 +509,7 @@
    "rush_def_epa": -0.032,
    "ranks": {
     "off_epa": 15,
-    "def_epa": 22,
+    "def_epa": 23,
     "pass_off_epa": 16,
     "pass_def_epa": 24,
     "rush_off_epa": 16,
@@ -531,11 +531,11 @@
    "pass_def_epa": 0.032,
    "rush_def_epa": 0.016,
    "ranks": {
-    "off_epa": 21,
-    "def_epa": 18,
+    "off_epa": 20,
+    "def_epa": 19,
     "pass_off_epa": 20,
     "pass_def_epa": 17,
-    "rush_off_epa": 20,
+    "rush_off_epa": 19,
     "rush_def_epa": 27
    },
    "primary_qb": "Tyler Shough"
@@ -547,19 +547,19 @@
    "pf_pg": 21.6,
    "pa_pg": 23.0,
    "last5_margin": -6.6,
-   "off_epa": 0.003,
-   "pass_off_epa": 0.037,
-   "rush_off_epa": -0.04,
-   "def_epa": 0.015,
-   "pass_def_epa": 0.038,
-   "rush_def_epa": -0.012,
+   "off_epa": -0.009,
+   "pass_off_epa": 0.026,
+   "rush_off_epa": -0.052,
+   "def_epa": 0.01,
+   "pass_def_epa": 0.04,
+   "rush_def_epa": -0.026,
    "ranks": {
-    "off_epa": 17,
+    "off_epa": 22,
     "def_epa": 15,
-    "pass_off_epa": 17,
+    "pass_off_epa": 19,
     "pass_def_epa": 18,
-    "rush_off_epa": 18,
-    "rush_def_epa": 19
+    "rush_off_epa": 23,
+    "rush_def_epa": 17
    },
    "primary_qb": "J.J. McCarthy"
   },
@@ -580,7 +580,7 @@
     "off_epa": 12,
     "def_epa": 14,
     "pass_off_epa": 11,
-    "pass_def_epa": 20,
+    "pass_def_epa": 21,
     "rush_off_epa": 25,
     "rush_def_epa": 9
    },
@@ -627,7 +627,7 @@
     "def_epa": 5,
     "pass_off_epa": 27,
     "pass_def_epa": 7,
-    "rush_off_epa": 19,
+    "rush_off_epa": 18,
     "rush_def_epa": 2
    },
    "primary_qb": "Aaron Rodgers"
@@ -715,7 +715,7 @@
    "pass_def_epa": 0.17,
    "rush_def_epa": 0.001,
    "ranks": {
-    "off_epa": 22,
+    "off_epa": 21,
     "def_epa": 30,
     "pass_off_epa": 23,
     "pass_def_epa": 29,
@@ -739,11 +739,11 @@
    "rush_def_epa": -0.019,
    "ranks": {
     "off_epa": 14,
-    "def_epa": 21,
+    "def_epa": 22,
     "pass_off_epa": 22,
     "pass_def_epa": 22,
     "rush_off_epa": 10,
-    "rush_def_epa": 18
+    "rush_def_epa": 20
    },
    "primary_qb": "Jayden Daniels"
   }
