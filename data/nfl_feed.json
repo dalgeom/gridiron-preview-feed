@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T23:13:18Z",
+  "generated_at": "2026-12-29T04:33:44Z",
   "season": 2026,
-  "through_week": 15,
+  "through_week": 16,
   "source_files": [
    "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
    "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
@@ -242,12 +242,12 @@
    "primary_qb": "Bo Nix"
   },
   "DET": {
-   "elo": 1647.7,
-   "games": 14,
-   "record": "11-3",
-   "pf_pg": 28.6,
-   "pa_pg": 22.8,
-   "last5_margin": 4.8,
+   "elo": 1657.0,
+   "games": 15,
+   "record": "12-3",
+   "pf_pg": 27.9,
+   "pa_pg": 21.9,
+   "last5_margin": 4.2,
    "off_epa": 0.105,
    "pass_off_epa": 0.197,
    "rush_off_epa": -0.001,
@@ -541,12 +541,12 @@
    "primary_qb": "Tyler Shough"
   },
   "NYG": {
-   "elo": 1498.5,
-   "games": 14,
-   "record": "8-5-1",
-   "pf_pg": 22.4,
-   "pa_pg": 23.4,
-   "last5_margin": -4.2,
+   "elo": 1489.2,
+   "games": 15,
+   "record": "8-6-1",
+   "pf_pg": 21.6,
+   "pa_pg": 23.0,
+   "last5_margin": -6.6,
    "off_epa": 0.003,
    "pass_off_epa": 0.037,
    "rush_off_epa": -0.04,
@@ -749,64 +749,6 @@
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026_16_NYG_DET",
-   "game_type": "REG",
-   "week": 16,
-   "gameday": "2026-12-28",
-   "gametime": "20:15",
-   "away": "NYG",
-   "home": "DET",
-   "location": "Home",
-   "away_rest": 8,
-   "home_rest": 8,
-   "away_qb_name": "J.J. McCarthy",
-   "home_qb_name": "Jared Goff",
-   "roof": "dome",
-   "temp": null,
-   "wind": null,
-   "injuries": {
-    "away": [
-     {
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "status": "Out"
-     },
-     {
-      "name": "Deonte Banks",
-      "position": "CB",
-      "status": "Out"
-     },
-     {
-      "name": "Jon Runyan",
-      "position": "G",
-      "status": "Out"
-     },
-     {
-      "name": "Paulson Adebo",
-      "position": "CB",
-      "status": "Out"
-     }
-    ],
-    "home": [
-     {
-      "name": "Blake Miller",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Giovanni Manu",
-      "position": "T",
-      "status": "Out"
-     },
-     {
-      "name": "Thomas Harper",
-      "position": "S",
-      "status": "Out"
-     }
-    ]
-   }
-  },
   {
    "game_id": "2026_17_BAL_CIN",
    "game_type": "REG",
