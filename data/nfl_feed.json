@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T03:25:23Z",
+  "generated_at": "2026-12-31T20:26:23Z",
   "season": 2026,
   "through_week": 16,
   "source_files": [
@@ -23,14 +23,14 @@
    "rush_off_epa": -0.051,
    "def_epa": 0.097,
    "pass_def_epa": 0.22,
-   "rush_def_epa": -0.026,
+   "rush_def_epa": -0.027,
    "ranks": {
     "off_epa": 29,
     "def_epa": 31,
     "pass_off_epa": 26,
     "pass_def_epa": 32,
     "rush_off_epa": 22,
-    "rush_def_epa": 16
+    "rush_def_epa": 15
    },
    "primary_qb": "Jacoby Brissett"
   },
@@ -260,7 +260,7 @@
     "pass_off_epa": 2,
     "pass_def_epa": 20,
     "rush_off_epa": 14,
-    "rush_def_epa": 15
+    "rush_def_epa": 16
    },
    "primary_qb": "Jared Goff"
   },
@@ -766,8 +766,55 @@
    "temp": null,
    "wind": null,
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     {
+      "name": "Chidobe Awuzie",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Kyle Hamilton",
+      "position": "S",
+      "status": "Out"
+     },
+     {
+      "name": "Marlon Humphrey",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Ronnie Stanley",
+      "position": "T",
+      "status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "name": "Cedric Johnson",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Dalton Risner",
+      "position": "G",
+      "status": "Out"
+     },
+     {
+      "name": "Daxton Hill",
+      "position": "CB",
+      "status": "Out"
+     },
+     {
+      "name": "Shemar Stewart",
+      "position": "DE",
+      "status": "Out"
+     },
+     {
+      "name": "Swayze Bozeman",
+      "position": "LB",
+      "status": "Out"
+     }
+    ]
    }
   },
   {
